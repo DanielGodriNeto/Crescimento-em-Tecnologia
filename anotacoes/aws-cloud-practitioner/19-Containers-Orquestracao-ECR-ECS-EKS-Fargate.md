@@ -16,3 +16,16 @@ Parte de: [[00-MAPA-AWS-Cloud-Practitioner]]
 | **Amazon ECS** (*Elastic Container Service*) | Orquestrador nativo AWS (escala, health checks, ciclo de vida) | Quer orquestração integrada à AWS sem complexidade extra |
 | **Amazon EKS** (*Elastic Kubernetes Service*) | Orquestração gerenciada de **Kubernetes** | Já usa ou precisa do ecossistema Kubernetes |
 | **AWS Fargate** | Motor de computação **serverless** para containers (ECS/EKS) | Quer rodar containers **sem gerenciar servidores EC2** |
+
+```mermaid
+flowchart LR
+    Img["Docker Image"] --> ECR["Amazon ECR (Registro)"]
+    ECR --> Orch["Orquestrador: ECS ou EKS (Kubernetes)"]
+    Orch --> Compute["Compute: AWS Fargate (Serverless) ou EC2"]
+```
+
+## Pegadinha de Prova
+- **Trio clássico de prova (Containers + Kubernetes + Sem gerenciar servidores):** **Amazon ECR** (guardar imagem) + **Amazon EKS** (Kubernetes) + **AWS Fargate** (rodar sem servidores).
+
+## Ponte 110% (Projeto 05 — Lab Kubernetes)
+- No **Projeto 05** (`05-lab-infra-k8s-sec-suporte.md`), o lab local com `kind`/`k3s` ensina exatamente os manifestos Kubernetes que depois rodam no **Amazon EKS** em produção.
