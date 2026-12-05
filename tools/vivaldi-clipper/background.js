@@ -19,20 +19,30 @@ async function captureAndSave(tab) {
     return;
   }
 
-  const [{ result }] = await chrome.scripting.executeScript({
-    target: { tabId: tab.id },
+  const results = await chrome.scripting.executeScript({
+    target: { tabId: tab.id, allFrames: true },
     func: () => {
       const html = document.documentElement.outerHTML;
-      const meta = `<!-- SOURCE_URL: ${location.href} | SAVED_AT: ${new Date().toISOString()} -->\n`;
+      const textLen = (document.body?.innerText || "").trim().length;
       return {
+        isTop: window === window.top,
+        url: location.href,
         title: document.title,
-        content: meta + "<!doctype html>\n" + html
+        textLen,
+        html
       };
     }
   });
 
-  const filename = `inbox-cursos/${timestamp()}_${slugify(result.title)}.html`;
-  const dataUrl = "data:text/html;charset=utf-8," + encodeURIComponent(result.content);
+  const valid = results.map((r) => r.result).filter(Boolean);
+  const top = valid.find((r) => r.isTop) || valid[0];
+  const header = `<!-- SOURCE_URL: ${top.url} | SAVED_AT: ${new Date().toISOString()} | FRAMES: ${valid.length} -->\n`;
+  const combined = valid
+    .map((f, idx) => `\n<!-- ===== FRAME ${idx} (top=${f.isTop}, textLen=${f.textLen}): ${f.url} ===== -->\n${f.html}`)
+    .join("\n");
+
+  const filename = `inbox-cursos/${timestamp()}_${slugify(top.title)}.html`;
+  const dataUrl = "data:text/html;charset=utf-8," + encodeURIComponent(header + "<!doctype html>\n" + combined);
 
   await chrome.downloads.download({
     url: dataUrl,

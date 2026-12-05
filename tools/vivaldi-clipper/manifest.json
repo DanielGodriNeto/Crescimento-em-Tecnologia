@@ -4,6 +4,7 @@
   "version": "1.0.0",
   "description": "Salva a página atual silenciosamente em Downloads/inbox-cursos com 1 atalho.",
   "permissions": ["activeTab", "scripting", "downloads"],
+  "host_permissions": ["<all_urls>"],
   "action": {
     "default_title": "Salvar página em inbox-cursos (Alt+Shift+S)"
   },
