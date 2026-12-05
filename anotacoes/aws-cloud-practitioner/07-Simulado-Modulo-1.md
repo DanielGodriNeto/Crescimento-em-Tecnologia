@@ -53,3 +53,31 @@ Segundo o Shared Responsibility Model, quais duas tarefas são responsabilidade 
 <details><summary>Ver resposta</summary>
 <b>Resposta:</b> <b>Gerenciar patches do sistema operacional (OS)</b> e <b>criptografar dados client-side</b>. (Segurança física, hardware e atualização de software de serviços gerenciados são da AWS.)
 </details>
+
+---
+
+## Parte B — Questões Simuladas Inéditas (Baseadas no Transcrito)
+
+### S1. Analogia da Cafeteria & Desprovisionamento ([[01-Modelo-Cliente-Servidor-e-Pay-As-You-Go]])
+Uma startup lança uma campanha promocional de 48 horas e provisiona 10 servidores extras na AWS. Após o evento, ela desprovisiona os 10 servidores. O que acontece com a cobrança desses recursos?
+<details><summary>Ver resposta</summary>
+<b>Resposta:</b> A cobrança pelos 10 servidores para <b>imediatamente</b> após o desprovisionamento (modelo <i>pay-as-you-go</i>, sem pagar por capacidade ociosa).
+</details>
+
+### S2. Origem dos Serviços AWS ([[02-Definicao-Cloud-e-Modelos-de-Deploy]])
+Qual foi o primeiro serviço público de infraestrutura lançado pela AWS em novembro de 2004, antes do S3 e do EC2?
+<details><summary>Ver resposta</summary>
+<b>Resposta:</b> <b>Amazon SQS (Simple Queue Service)</b>. Em 2006 vieram o Amazon S3 e o Amazon EC2.
+</details>
+
+### S3. Latência em Expansão Internacional ([[06-Cloud-no-Mundo-Real-Ecommerce]])
+Um e-commerce de Seattle quer atender usuários na Europa e na Ásia com menor latência. Qual decisão de arquitetura na AWS resolve isso diretamente?
+<details><summary>Ver resposta</summary>
+<b>Resposta:</b> Implantar a aplicação em <b>AWS Regions próximas aos clientes</b> (ex.: <code>eu-west-1</code> na Irlanda e <code>ap-southeast-1</code> em Singapura) e distribuir em pelo menos 2 AZs por Region.
+</details>
+
+### S4. Backdoor no Sistema Operacional ([[05-Modelo-de-Responsabilidade-Compartilhada]])
+A AWS descobre uma vulnerabilidade crítica no sistema operacional rodando dentro de uma instância de um cliente. A AWS pode entrar no OS e aplicar o patch automaticamente?
+<details><summary>Ver resposta</summary>
+<b>Resposta:</b> <b>Não.</b> A AWS não possui backdoor nem chaves de acesso ao OS do cliente; ela pode notificar o dono da conta, mas aplicar patches no OS é 100% responsabilidade do cliente (<i>Security IN the Cloud</i>).
+</details>
