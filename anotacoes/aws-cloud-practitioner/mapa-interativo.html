@@ -58,14 +58,14 @@
 </head>
 <body>
 <div class="wrap">
-  <div class="eyebrow">AWS Cloud Practitioner Essentials · Módulos 1 &amp; 2 (26%)</div>
+  <div class="eyebrow">AWS Cloud Practitioner Essentials · Módulos 1, 2 &amp; 3 (39%)</div>
   <h1>Mapa Global Interativo &amp; Laboratório</h1>
-  <p class="lead">Grafo clicável dos Módulos 1 e 2, 3 simuladores práticos (Multi-AZ + Latência, Shared Responsibility e Preço EC2/Mensageria) e simulado de 24 questões com memória salva e modo <b>Revisar só o que errei</b>.</p>
+  <p class="lead">Grafo clicável dos Módulos 1, 2 e 3, 3 simuladores práticos (Multi-AZ + Latência, Consultor Compute/EC2/Serverless/Containers e Shared Responsibility) e simulado de 34 questões com memória salva e modo <b>Revisar só o que errei</b>.</p>
 
   <div class="tabs">
-    <button class="tab active" data-tab="grafo">1. Grafo Global (M1 + M2)</button>
+    <button class="tab active" data-tab="grafo">1. Grafo Global (M1 + M2 + M3)</button>
     <button class="tab" data-tab="lab">2. Laboratórios Práticos</button>
-    <button class="tab" data-tab="quiz">3. Simulado (24 questões)</button>
+    <button class="tab" data-tab="quiz">3. Simulado (34 questões)</button>
   </div>
 
   <!-- TAB 1: GRAFO GLOBAL -->
@@ -96,6 +96,14 @@
         <g class="node m2" role="button" tabindex="0" data-id="n13" transform="translate(510,212)"><rect width="150" height="44"/><text x="75" y="20" text-anchor="middle">13. EC2 Auto</text><text x="75" y="36" text-anchor="middle">Scaling</text></g>
         <g class="node m2" role="button" tabindex="0" data-id="n14" transform="translate(415,316)"><rect width="170" height="44"/><text x="85" y="20" text-anchor="middle">14. Elastic Load</text><text x="85" y="36" text-anchor="middle">Balancing (ELB)</text></g>
         <g class="node m2" role="button" tabindex="0" data-id="n15" transform="translate(405,404)"><rect width="190" height="44"/><text x="95" y="20" text-anchor="middle">15. SQS &amp; SNS</text><text x="95" y="36" text-anchor="middle">(Loosely Coupled)</text></g>
+
+        <!-- M3 cluster -->
+        <path class="edge" d="M170,294 L95,346" /><path class="edge" d="M170,294 L245,346" />
+        <path class="edge" d="M170,294 L170,404" />
+        <g class="node" role="button" tabindex="0" data-id="m3" transform="translate(65,274)"><rect width="210" height="36" style="stroke:#c9462a;"/><text x="105" y="22" text-anchor="middle">M3: Compute Services</text></g>
+        <g class="node" role="button" tabindex="0" data-id="n17" transform="translate(15,346)"><rect width="150" height="44" style="stroke:#c9462a;"/><text x="75" y="20" text-anchor="middle">17–18. Serverless</text><text x="75" y="36" text-anchor="middle">&amp; AWS Lambda</text></g>
+        <g class="node" role="button" tabindex="0" data-id="n19" transform="translate(175,346)"><rect width="155" height="44" style="stroke:#c9462a;"/><text x="77" y="20" text-anchor="middle">19. ECR, ECS,</text><text x="77" y="36" text-anchor="middle">EKS &amp; Fargate</text></g>
+        <g class="node" role="button" tabindex="0" data-id="n20" transform="translate(70,404)"><rect width="200" height="44" style="stroke:#c9462a;"/><text x="100" y="20" text-anchor="middle">20. Beanstalk, Batch</text><text x="100" y="36" text-anchor="middle">&amp; Lightsail</text></g>
       </svg>
       <div class="panel" id="node-detail"></div>
     </div>
@@ -127,6 +135,10 @@
           <option value="mix">Workloads críticos contínuos + jobs batch tolerantes a interrupção</option>
           <option value="bug">Notificar múltiplos engenheiros em tempo real quando um bug surge</option>
           <option value="queue">Desacoplar API rápida de workers lentos de webhook em background</option>
+          <option value="lambda">Processar imagens automaticamente ao fazer upload em um bucket S3</option>
+          <option value="k8s">Guardar imagem Docker + orquestrar Kubernetes + sem gerenciar servidores</option>
+          <option value="batch">Rodar milhares de simulações científicas paralelas (protein folding)</option>
+          <option value="blog">Hospedar blog simples com tráfego baixo e preço mensal previsível</option>
         </select>
       </label>
       <div class="status-bar" id="ec2-advice" style="margin-top:12px;"></div>
@@ -142,11 +154,12 @@
   <section id="quiz" class="view">
     <div class="panel">
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:8px;">
-        <h2>Simulado (M1 + M2) — Placar: <span id="q-score">0</span> / 24</h2>
+        <h2>Simulado (M1 + M2 + M3) — Placar: <span id="q-score">0</span> / 34</h2>
         <div id="q-filters" style="display:flex;flex-wrap:wrap;gap:6px;">
-          <button class="btn-sm active" data-f="all" onclick="renderQuiz('all',this)">Todas (24)</button>
+          <button class="btn-sm active" data-f="all" onclick="renderQuiz('all',this)">Todas (34)</button>
           <button class="btn-sm" data-f="m1" onclick="renderQuiz('m1',this)">Módulo 1 (12)</button>
           <button class="btn-sm" data-f="m2" onclick="renderQuiz('m2',this)">Módulo 2 (12)</button>
+          <button class="btn-sm" data-f="m3" onclick="renderQuiz('m3',this)">Módulo 3 (10)</button>
           <button class="btn-sm" data-f="wrong" onclick="renderQuiz('wrong',this)">Revisar só o que errei</button>
           <button class="btn-sm" onclick="resetQuiz()">Resetar placar</button>
         </div>
@@ -169,7 +182,11 @@ const NODES = {
   n12: { title: "12. Os 5 Modelos de Preço EC2", file: "12-Precificacao-EC2.md", points: ["On-Demand (sem compromisso), Savings Plans (críticos flexíveis), Reserved (até 75%, 1-3 anos), Spot (até 90%, tolera interrupção), Dedicated Hosts."], trap: "Críticos + jobs sem urgência = Savings Plans + Spot." },
   n13: { title: "13. EC2 Auto Scaling", file: "13-Escalabilidade-EC2-Auto-Scaling.md", points: ["Elasticity = cresce E encolhe automaticamente.", "Dynamic Scaling (tempo real) + Predictive Scaling (ML).", "Min / Desired / Max capacity + AMI."], trap: "Auto Scaling ajusta instâncias por métricas; não roteia tráfego." },
   n14: { title: "14. Elastic Load Balancing (ELB)", file: "14-Elastic-Load-Balancing-ELB.md", points: ["Ponto único de entrada que distribui tráfego entre instâncias saudáveis em múltiplas AZs.", "Trabalha em dupla com EC2 Auto Scaling."], trap: "ELB não cria instâncias; só distribui tráfego." },
-  n15: { title: "15. SQS & SNS (Loosely Coupled)", file: "15-Mensageria-e-Filas-SQS-SNS.md", points: ["Loosely coupled: se 1 componente falha, o resto continua operando.", "SQS = fila assíncrona (pull). SNS = Pub/Sub tempo real para múltiplos assinantes (push)."], trap: "Notificação imediata para vários times = SNS (não SQS)." }
+  n15: { title: "15. SQS & SNS (Loosely Coupled)", file: "15-Mensageria-e-Filas-SQS-SNS.md", points: ["Loosely coupled: se 1 componente falha, o resto continua operando.", "SQS = fila assíncrona (pull). SNS = Pub/Sub tempo real para múltiplos assinantes (push)."], trap: "Notificação imediata para vários times = SNS (não SQS)." },
+  m3: { title: "Módulo 3: Exploring Compute Services", file: "00-MAPA-AWS-Cloud-Practitioner.md", points: ["Serverless, AWS Lambda, Containers (ECR/ECS/EKS/Fargate), Elastic Beanstalk, AWS Batch e Lightsail."], trap: "Serverless não significa cliente gerencia nada — o código é sempre seu." },
+  n17: { title: "17–18. Serverless & AWS Lambda", file: "18-AWS-Lambda.md", points: ["Cliente gerencia apenas o código da aplicação; AWS gerencia servidores, OS, escala e HA.", "Lambda é event-driven (ex.: upload no S3 dispara processamento automático)."], trap: "Não use Lambda para banco relacional ou HPC de horas." },
+  n19: { title: "19. ECR, ECS, EKS & Fargate", file: "19-Containers-Orquestracao-ECR-ECS-EKS-Fargate.md", points: ["Containers garantem consistência dev→staging→prod.", "ECR = registro de imagens; ECS = orquestrador AWS; EKS = Kubernetes; Fargate = serverless para containers."], trap: "Trio Kubernetes sem servidor: ECR + EKS + Fargate." },
+  n20: { title: "20. Beanstalk, Batch & Lightsail", file: "20-Servicos-Adicionais-Beanstalk-Batch-Lightsail.md", points: ["Elastic Beanstalk = PaaS web rápido.", "AWS Batch = milhares de jobs paralelos (ex.: protein folding).", "Lightsail = blogs/sites simples com preço previsível."], trap: "Simulações paralelas em massa = AWS Batch; blog simples = Lightsail." }
 };
 
 function showNode(id) {
@@ -227,7 +244,11 @@ const ADVICE = {
   steady: "Recomendação: Reserved Instances (1–3 anos) — até 75% de desconto para cargas estáveis e previsíveis.",
   mix: "Recomendação: Savings Plans (workloads críticos) + Spot Instances (jobs batch tolerantes a interrupção, até 90% off).",
   bug: "Recomendação: Amazon SNS — entrega notificações em tempo real para múltiplos assinantes simultaneamente (Pub/Sub).",
-  queue: "Recomendação: Amazon SQS — fila assíncrona que desacopla produtor e consumidor sem perder mensagens."
+  queue: "Recomendação: Amazon SQS — fila assíncrona que desacopla produtor e consumidor sem perder mensagens.",
+  lambda: "Recomendação: AWS Lambda — compute serverless event-driven que escala automaticamente a cada upload no S3.",
+  k8s: "Recomendação: Amazon ECR + Amazon EKS + AWS Fargate — armazena imagem, orquestra Kubernetes e roda sem gerenciar servidores.",
+  batch: "Recomendação: AWS Batch — agenda e escala automaticamente milhares de jobs paralelos em lote.",
+  blog: "Recomendação: Amazon Lightsail — pacote simples (compute + storage) com preço mensal previsível."
 };
 window.showAdvice = () => { document.getElementById('ec2-advice').textContent = ADVICE[document.getElementById('ec2-scen').value]; };
 showAdvice();
@@ -281,7 +302,17 @@ const QUIZ = [
   { mod:"m2", q:"[M2 Simulada] O que é multi-tenancy no EC2?", opts:["VMs isoladas pelo hypervisor compartilhando host físico.","Clientes compartilham o mesmo OS.","1 app por data center."], ans:0, why:"Hardware compartilhado com isolamento estrito via hypervisor." },
   { mod:"m2", q:"[M2 Simulada] Analytics de dados locais com alto throughput de disco:", opts:["General Purpose","Storage Optimized","Accelerated Computing"], ans:1, why:"Storage Optimized foca em alto IOPS e throughput de disco local." },
   { mod:"m2", q:"[M2 Simulada] Principal vantagem da AWS CLI sobre o Console?", opts:["Interface visual.","Automação e scripting, reduzindo passos manuais e erros.","Só funciona no Windows."], ans:1, why:"CLI permite scripts reproduzíveis e automação." },
-  { mod:"m2", q:"[M2 Simulada] Diferença entre Scalability e Elasticity?", opts:["Elasticity cresce E encolhe automaticamente conforme a demanda.","São sinônimos exatos.","Elasticity só aumenta capacidade."], ans:0, why:"Elasticidade inclui reduzir recursos quando a demanda cai." }
+  { mod:"m2", q:"[M2 Simulada] Diferença entre Scalability e Elasticity?", opts:["Elasticity cresce E encolhe automaticamente conforme a demanda.","São sinônimos exatos.","Elasticity só aumenta capacidade."], ans:0, why:"Elasticidade inclui reduzir recursos quando a demanda cai." },
+  { mod:"m3", q:"[M3] O que o cliente gerencia em um serviço serverless como AWS Lambda?", opts:["Servidores físicos.","Nada — AWS gerencia tudo.","O código da aplicação."], ans:2, why:"No serverless o cliente gerencia apenas o código da aplicação." },
+  { mod:"m3", q:"[M3] Dev quer focar só em escrever e implantar código sem gerenciar servidores ou escala:", opts:["Unmanaged","Serverless","On-premises"], ans:1, why:"Serverless abstrai servidores, escala e disponibilidade." },
+  { mod:"m3", q:"[M3] Melhor cenário para AWS Lambda:", opts:["Processar imagens automaticamente ao subir no S3.","Rodar banco relacional complexo.","HPC de várias horas."], ans:0, why:"Lambda é ideal para cargas event-driven." },
+  { mod:"m3", q:"[M3] Guardar imagem de container + Kubernetes + sem gerenciar servidores:", opts:["S3 + ECS + EC2","Amazon ECR + Amazon EKS + AWS Fargate","ECR + Lambda + EC2"], ans:1, why:"ECR guarda, EKS orquestra Kubernetes, Fargate roda sem servidor." },
+  { mod:"m3", q:"[M3] Imagem no ECR precisa escalar containers por tráfego e checar saúde:", opts:["Amazon ECS ou Amazon EKS","EC2 manual","AWS Lambda"], ans:0, why:"ECS e EKS gerenciam ciclo de vida, escala e health checks de containers." },
+  { mod:"m3", q:"[M3] Garantir que a app rode igual em dev, staging e produção:", opts:["Recriar ambiente manual no EC2.","Empacotar a app em um container com todas as dependências.","Usar versões diferentes por ambiente."], ans:1, why:"Containers garantem portabilidade e consistência entre ambientes." },
+  { mod:"m3", q:"[M3] Milhares de simulações paralelas de protein folding sem tempo real:", opts:["AWS Batch","Amazon Lightsail","AWS Lambda"], ans:0, why:"AWS Batch agenda e escala filas de jobs paralelos em larga escala." },
+  { mod:"m3", q:"[M3] Blog simples com tráfego mínimo e preço previsível:", opts:["AWS Fargate","Amazon Lightsail","AWS Batch"], ans:1, why:"Lightsail entrega compute + storage simples com preço previsível." },
+  { mod:"m3", q:"[M3 Simulada] O que o AWS Fargate elimina ao rodar ECS/EKS?", opts:["A necessidade de gerenciar instâncias EC2 subjacentes.","O uso de imagens Docker.","O uso de ECR."], ans:0, why:"Fargate é o motor serverless de compute para containers." },
+  { mod:"m3", q:"[M3 Simulada] Vantagem do AWS Elastic Beanstalk?", opts:["Você sobe o código e a AWS provisiona EC2, ELB e Auto Scaling automaticamente.","Substitui o S3.","Só roda jobs batch."], ans:0, why:"Elastic Beanstalk é PaaS que automatiza o provisionamento web." }
 ];
 
 let saved = JSON.parse(localStorage.getItem('aws_ccp_quiz_v2') || '{}');
@@ -301,6 +332,7 @@ window.renderQuiz = (filter, btn) => {
     const picked = saved[idx];
     if (filter === 'm1' && item.mod !== 'm1') return '';
     if (filter === 'm2' && item.mod !== 'm2') return '';
+    if (filter === 'm3' && item.mod !== 'm3') return '';
     if (filter === 'wrong' && (picked === undefined || picked === item.ans)) return '';
     return `<div class="q-card"><b>${idx + 1}. ${item.q}</b>
       ${item.opts.map((o, oi) => {
