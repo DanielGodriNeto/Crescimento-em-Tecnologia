@@ -7,10 +7,11 @@
 ## 1. AWS Cloud Practitioner Essentials (Prioridade #1 · 7 gaps)
 - **Link:** https://explore.skillbuilder.aws/learn/course/external/view/elearning/134/aws-cloud-practitioner-essentials
 - **Gaps resolvidos:** `P0` AWS S3/EC2/IAM, `P0` Docker Cloud, `P1` Serverless/Lambda, `P1` K8s/EKS, `P1` HTTPS/LB, `P1` Backup/DR, `P1` Certificação Cloud.
-- **Status:** `[ ] Não iniciado` | `[ ] Em andamento` | `[ ] Concluído`
+- **Status:** `[ ] Não iniciado` | `[x] Em andamento (13% — Módulo 1 concluído)` | `[ ] Concluído`
+- **Mapa & Notas Obsidian:** [00-MAPA-AWS-Cloud-Practitioner.md](../anotacoes/aws-cloud-practitioner/00-MAPA-AWS-Cloud-Practitioner.md)
 - **Feedback & Anotações:**
   - Certificado / badge (link ou arquivo):
-  - Conceitos-chave aplicados no Projeto 01:
+  - Conceitos-chave aplicados no Projeto 01: Modelo cliente-servidor, pay-as-you-go, Regions/AZs (High Availability/Fault Tolerance) e Shared Responsibility Model (Security OF vs IN the Cloud).
   - Dúvidas para revisar depois:
 
 ---
