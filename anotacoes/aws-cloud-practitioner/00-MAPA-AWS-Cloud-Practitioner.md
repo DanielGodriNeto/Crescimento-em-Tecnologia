@@ -1,38 +1,57 @@
 ---
 tags: [aws, cloud-practitioner, moc, mapa]
 curso: AWS Cloud Practitioner Essentials
-progresso: 13% (Módulo 1 concluído)
+progresso: 26% (Módulos 1 e 2 concluídos)
 ---
 
 # Mapa do Curso — AWS Cloud Practitioner Essentials
 
-> **Escopo atual:** Apenas conteúdo capturado do **Módulo 1: Introduction to the Cloud** (6 lições + 8 questões de Assessment).
+> **Escopo atual:** **Módulo 1 (Introduction to the Cloud)** + **Módulo 2 (Compute in the Cloud)** concluídos.
+> **Extras 110%:** [[CHEATSHEET-AWS-Cloud-Practitioner]] · `anki-aws-cloud-practitioner.csv` · `mapa-interativo.html` · Learn Harness SRS sincronizado.
 
-## Grafo de Conceitos (Módulo 1)
+## Grafo Global de Conceitos (Módulos 1 & 2)
 
 ```mermaid
 flowchart TD
-    M1["Módulo 1: Introduction to the Cloud"] --> CS["01. Cliente-Servidor & Pay-as-you-go"]
-    M1 --> DEF["02. Definição de Cloud & Modelos de Deploy"]
-    M1 --> BEN["03. 6 Benefícios da Nuvem AWS"]
-    M1 --> INFRA["04. Infraestrutura Global AWS"]
-    M1 --> SRM["05. Responsabilidade Compartilhada"]
-    M1 --> REAL["06. Caso Real: E-commerce Global"]
-    M1 --> QUIZ["07. Simulado Módulo 1 (8 questões)"]
+    M1["Módulo 1: Intro to Cloud"] --> CS["01. Cliente-Servidor & Pay-as-you-go"]
+    M1 --> DEF["02. Definição & Deploy Models"]
+    M1 --> BEN["03. 6 Benefícios AWS"]
+    M1 --> INFRA["04. Infraestrutura Global"]
+    M1 --> SRM["05. Shared Responsibility"]
+    M1 --> REAL["06. Caso Real: E-commerce"]
 
-    CS -->|"paga só pelo uso"| BEN
-    DEF -->|"Cloud / On-Prem / Hybrid"| BEN
-    BEN -->|"Go Global in Minutes"| INFRA
-    INFRA -->|"Regions → 3+ AZs → Data Centers"| REAL
-    SRM -->|"Security OF vs IN the Cloud"| REAL
-    REAL -.->|"validação"| QUIZ
+    M2["Módulo 2: Compute in the Cloud"] --> EC2["08. Intro EC2 & Multi-tenancy"]
+    M2 --> TYPES["09. 5 Famílias EC2"]
+    M2 --> PROV["10. Console, CLI & SDK"]
+    M2 --> DEMO["11. Demo EC2 & AMI"]
+    M2 --> PRICE["12. 5 Preços EC2"]
+    M2 --> ASG["13. EC2 Auto Scaling"]
+    M2 --> ELB["14. Elastic Load Balancing"]
+    M2 --> MSG["15. SQS & SNS (Loosely Coupled)"]
+
+    INFRA --> ELB
+    SRM --> PROV
+    DEMO -->|"AMI consistente"| ASG
+    ASG <-->|"instâncias + tráfego"| ELB
+    ELB --> MSG
 ```
 
-## Notas do Módulo 1 (Obsidian `[[wikilinks]]`)
-1. [[01-Modelo-Cliente-Servidor-e-Pay-As-You-Go]] — Analogia da cafeteria, requisições/respostas e pagar só pelo que usa.
-2. [[02-Definicao-Cloud-e-Modelos-de-Deploy]] — História da AWS (SQS 2004, S3/EC2 2006), definição oficial e Cloud vs. On-Premises vs. Hybrid.
-3. [[03-Seis-Beneficios-da-Nuvem-AWS]] — Os 6 benefícios clássicos de negócio e escala na AWS.
-4. [[04-Infraestrutura-Global-AWS]] — Regions, Availability Zones (AZs), Data Centers, High Availability e Fault Tolerance.
-5. [[05-Modelo-de-Responsabilidade-Compartilhada]] — *Security OF the Cloud* (AWS) vs. *Security IN the Cloud* (Cliente).
-6. [[06-Cloud-no-Mundo-Real-Ecommerce]] — Como Infraestrutura Global + Responsabilidade Compartilhada atuam juntas num e-commerce global.
-7. [[07-Simulado-Modulo-1]] — Simulado completo com as 8 questões oficiais do Assessment + gabarito comentado.
+## Módulo 1 — Introduction to the Cloud
+1. [[01-Modelo-Cliente-Servidor-e-Pay-As-You-Go]]
+2. [[02-Definicao-Cloud-e-Modelos-de-Deploy]]
+3. [[03-Seis-Beneficios-da-Nuvem-AWS]]
+4. [[04-Infraestrutura-Global-AWS]]
+5. [[05-Modelo-de-Responsabilidade-Compartilhada]]
+6. [[06-Cloud-no-Mundo-Real-Ecommerce]]
+7. [[07-Simulado-Modulo-1]] (8 oficiais + 4 simuladas)
+
+## Módulo 2 — Compute in the Cloud
+8. [[08-Introducao-Amazon-EC2]]
+9. [[09-Tipos-de-Instancias-EC2]]
+10. [[10-Provisionamento-AWS-Console-CLI-SDK]]
+11. [[11-Demo-Lancando-Instancia-EC2]]
+12. [[12-Precificacao-EC2]]
+13. [[13-Escalabilidade-EC2-Auto-Scaling]]
+14. [[14-Elastic-Load-Balancing-ELB]]
+15. [[15-Mensageria-e-Filas-SQS-SNS]]
+16. [[16-Simulado-Modulo-2]] (8 oficiais + 4 simuladas)
