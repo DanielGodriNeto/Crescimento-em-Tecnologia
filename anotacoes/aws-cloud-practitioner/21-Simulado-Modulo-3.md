@@ -55,3 +55,31 @@ Freelancer cria blog com tráfego mínimo querendo compute + storage num pacote 
 <details><summary>Ver resposta</summary>
 <b>Resposta:</b> <b>Amazon Lightsail</b>.
 </details>
+
+---
+
+## Parte B — Questões Simuladas Inéditas (Baseadas no Transcrito)
+
+### S1. Lambda vs. Banco de Dados Relacional ([[18-AWS-Lambda]])
+Por que o AWS Lambda NÃO é recomendado para rodar um banco de dados relacional com conexões frequentes?
+<details><summary>Ver resposta</summary>
+<b>Resposta:</b> O Lambda é projetado para execuções curtas orientadas a eventos (stateless), não para cargas persistentes com conexões contínuas.
+</details>
+
+### S2. Diferença entre ECS e EKS ([[19-Containers-Orquestracao-ECR-ECS-EKS-Fargate]])
+Quando escolher Amazon EKS em vez de Amazon ECS?
+<details><summary>Ver resposta</summary>
+<b>Resposta:</b> Quando o time já utiliza ou precisa especificamente do ecossistema <b>Kubernetes</b>.
+</details>
+
+### S3. O Que o AWS Fargate Elimina ([[19-Containers-Orquestracao-ECR-ECS-EKS-Fargate]])
+Qual problema operacional o AWS Fargate resolve ao rodar containers no ECS ou EKS?
+<details><summary>Ver resposta</summary>
+<b>Resposta:</b> Elimina a necessidade de provisionar e gerenciar instâncias EC2 subjacentes (compute serverless para containers).
+</details>
+
+### S4. Elastic Beanstalk vs. EC2 Manual ([[20-Servicos-Adicionais-Beanstalk-Batch-Lightsail]])
+Qual a vantagem do AWS Elastic Beanstalk para um desenvolvedor web que quer agilidade?
+<details><summary>Ver resposta</summary>
+<b>Resposta:</b> Você apenas envia o código e o Elastic Beanstalk provisiona e gerencia automaticamente EC2, ELB e Auto Scaling.
+</details>
