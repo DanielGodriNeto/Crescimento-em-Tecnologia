@@ -20,3 +20,9 @@ Parte de: [[00-MAPA-AWS-Cloud-Practitioner]]
 - **5 Preços EC2:** **On-Demand** (sem compromisso) | **Savings Plans** (gasto $/h flexível, críticos) | **Reserved** (até 75%, 1–3 anos previsíveis) | **Spot** (até 90%, tolera interrupção) | **Dedicated Hosts** (servidor físico exclusivo).
 - **Scaling & Tráfego:** **AMI** = imagem consistente | **Auto Scaling** = ajusta nº de instâncias (*Dynamic* / *Predictive*) | **ELB** = distribui tráfego + health checks.
 - **Mensageria (Loosely Coupled):** **SQS** = fila assíncrona (pull/desacoplamento) | **SNS** = Pub/Sub tempo real para vários assinantes (push).
+
+## Módulo 3 — Exploring Compute Services
+- **Serverless:** cliente gerencia **apenas o código**; AWS gerencia servidores, OS, escala e HA.
+- **AWS Lambda:** *event-driven* (ex.: upload no S3 → processa imagem automaticamente). Não usar para BD relacional ou HPC de horas.
+- **Containers (consistência dev→staging→prod):** **ECR** (armazena imagens) | **ECS** (orquestrador AWS) | **EKS** (Kubernetes) | **Fargate** (compute serverless para containers sem gerenciar EC2).
+- **Compute Adicional:** **Elastic Beanstalk** (PaaS — sobe código, AWS cria EC2/ELB/ASG) | **AWS Batch** (milhares de jobs paralelos, ex.: *protein folding*) | **Amazon Lightsail** (blog/site pequeno com preço mensal previsível).
