@@ -22,3 +22,10 @@
 5. **GitHub Atualizado por Marco:**
    - Micro-commit semântico + `git push` automático no repositório público `Crescimento-em-Tecnologia`.
    - Nunca subir `anotacoes/inbox/` (HTMLs brutos ficam locais no `.gitignore`).
+
+## Regra dos 110% (Extrapolar o Pedido)
+Entregar tudo acima é **100%** (o básico combinado). Para entregar **110%** em todo módulo/curso, sempre agregar valor extra não pedido que acelere sua aprovação em vagas e provas:
+- **Deck Anki pronto (`.csv`):** gerar flashcards de repetição espaçada prontos para importar no Anki.
+- **Ponte direta para Entrevista em Inglês (`#117`):** 2–3 perguntas reais de entrevista técnica em inglês sobre o módulo com resposta modelo curta.
+- **Ponte direta para os 5 Projetos:** mostrar exatamente onde aplicar o conceito do módulo no Projeto 01–05 (código/arquitetura real, não só teoria).
+- **Cheatsheet de 1 página + Revisão inteligente:** manter um resumo de véspera crescente e modo *"revisar só o que errei"* salvo no navegador (`localStorage`).
