@@ -1,39 +1,32 @@
 ---
 tags: [aws, cloud-practitioner, moc, mapa]
 curso: AWS Cloud Practitioner Essentials
-progresso: 26% (Módulos 1 e 2 concluídos)
+progresso: 39% (Módulos 1, 2 e 3 concluídos)
 ---
 
 # Mapa do Curso — AWS Cloud Practitioner Essentials
 
-> **Escopo atual:** **Módulo 1 (Introduction to the Cloud)** + **Módulo 2 (Compute in the Cloud)** concluídos.
+> **Escopo atual:** **Módulo 1 (Intro to Cloud)** + **Módulo 2 (Compute EC2)** + **Módulo 3 (Serverless, Containers & Compute)** concluídos.
 > **Extras 110%:** [[CHEATSHEET-AWS-Cloud-Practitioner]] · `anki-aws-cloud-practitioner.csv` · `mapa-interativo.html` · Learn Harness SRS sincronizado.
 
-## Grafo Global de Conceitos (Módulos 1 & 2)
+## Grafo Global de Conceitos (Módulos 1, 2 & 3)
 
 ```mermaid
 flowchart TD
-    M1["Módulo 1: Intro to Cloud"] --> CS["01. Cliente-Servidor & Pay-as-you-go"]
-    M1 --> DEF["02. Definição & Deploy Models"]
-    M1 --> BEN["03. 6 Benefícios AWS"]
-    M1 --> INFRA["04. Infraestrutura Global"]
+    M1["Módulo 1: Intro to Cloud"] --> INFRA["04. Infraestrutura Global"]
     M1 --> SRM["05. Shared Responsibility"]
-    M1 --> REAL["06. Caso Real: E-commerce"]
 
-    M2["Módulo 2: Compute in the Cloud"] --> EC2["08. Intro EC2 & Multi-tenancy"]
-    M2 --> TYPES["09. 5 Famílias EC2"]
-    M2 --> PROV["10. Console, CLI & SDK"]
-    M2 --> DEMO["11. Demo EC2 & AMI"]
-    M2 --> PRICE["12. 5 Preços EC2"]
-    M2 --> ASG["13. EC2 Auto Scaling"]
-    M2 --> ELB["14. Elastic Load Balancing"]
-    M2 --> MSG["15. SQS & SNS (Loosely Coupled)"]
+    M2["Módulo 2: Compute EC2"] --> EC2["08–12. EC2, CLI/SDK, Preços"]
+    M2 --> ASG["13–14. Auto Scaling + ELB"]
+    M2 --> MSG["15. SQS & SNS"]
 
-    INFRA --> ELB
-    SRM --> PROV
-    DEMO -->|"AMI consistente"| ASG
-    ASG <-->|"instâncias + tráfego"| ELB
-    ELB --> MSG
+    M3["Módulo 3: Compute Services"] --> SL["17–18. Serverless & AWS Lambda"]
+    M3 --> CT["19. ECR + ECS/EKS + Fargate"]
+    M3 --> ADD["20. Beanstalk, Batch, Lightsail"]
+
+    SRM --> SL
+    INFRA --> ASG
+    MSG --> SL
 ```
 
 ## Módulo 1 — Introduction to the Cloud
@@ -55,3 +48,10 @@ flowchart TD
 14. [[14-Elastic-Load-Balancing-ELB]]
 15. [[15-Mensageria-e-Filas-SQS-SNS]]
 16. [[16-Simulado-Modulo-2]] (8 oficiais + 4 simuladas)
+
+## Módulo 3 — Exploring Compute Services
+17. [[17-Introducao-Serverless-Computing]]
+18. [[18-AWS-Lambda]]
+19. [[19-Containers-Orquestracao-ECR-ECS-EKS-Fargate]]
+20. [[20-Servicos-Adicionais-Beanstalk-Batch-Lightsail]]
+21. [[21-Simulado-Modulo-3]] (8 oficiais + 4 simuladas)
