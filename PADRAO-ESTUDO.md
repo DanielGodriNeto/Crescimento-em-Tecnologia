@@ -19,8 +19,15 @@
    - Atualizar `00-MAPA-<CURSO>.md` (MOC + Mermaid global).
    - Atualizar `mapa-interativo.html` agregando os novos nós, simuladores e questões.
    - Atualizar o status e feedback em `cursos/CURSOS-GRATUITOS.md`.
-5. **GitHub Atualizado por Marco:**
-   - Micro-commit semântico + `git push` automático no repositório público `Crescimento-em-Tecnologia`.
+5. **GitHub Atualizado por Marco (Micro-Commits Atômicos):**
+   - **1 unidade lógica = 1 commit semântico** (nunca misturar várias entregas em um único commit gigante).
+   - Por lição/página, quebrar em commits limpos e distintos quando aplicável:
+     1. `docs(<curso>): add concept notes for <lição>`
+     2. `docs(<curso>): add Mermaid diagram and exam traps for <lição>`
+     3. `docs(<curso>): add English interview Q&A and project bridge for <lição>`
+     4. `test(<curso>): add official and simulated questions for <lição>`
+   - Para os extras 110%, fazer 1 commit por artefato: Cheatsheet, Anki CSV, nós no HTML, simulador no HTML, questões no HTML, mapa global e tracker de progresso.
+   - `git push` automático ao final de cada batch.
    - Nunca subir `anotacoes/inbox/` (HTMLs brutos ficam locais no `.gitignore`).
 
 ## Regra dos 110% (Extrapolar o Pedido)
