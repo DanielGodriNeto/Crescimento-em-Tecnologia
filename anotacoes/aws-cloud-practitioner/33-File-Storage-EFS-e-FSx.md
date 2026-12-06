@@ -11,3 +11,14 @@ Parte de: [[00-MAPA-AWS-Cloud-Practitioner]]
 |---|---|---|
 | **Amazon EFS** (*Elastic File System*) | Sistema de arquivos gerenciado **elástico para Linux (NFS / POSIX)** | Múltiplas instâncias EC2 acessam simultaneamente; cresce e encolhe automaticamente sem planejamento de capacidade |
 | **Amazon FSx** | Sistemas de arquivos gerenciados baseados em tecnologias consagradas | Suporta **Windows File Server** (SMB, Active Directory, deduplicação, latência sub-milissegundo), **Lustre**, **OpenZFS** e **NetApp ONTAP** |
+
+```mermaid
+flowchart TD
+    F{"Sistema de Arquivos Compartilhado?"}
+    F -->|"Linux / NFS / POSIX elástico"| EFS["Amazon EFS"]
+    F -->|"Windows / SMB / Active Directory"| FSX["Amazon FSx for Windows File Server"]
+```
+
+## Pegadinha de Prova
+- **Múltiplas EC2 Linux acessando o mesmo sistema de arquivos simultaneamente** = **Amazon EFS**.
+- **SMB + Active Directory + deduplicação + latência sub-milissegundo** = **Amazon FSx for Windows File Server**.
