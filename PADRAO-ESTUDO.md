@@ -19,14 +19,21 @@
    - Atualizar `00-MAPA-<CURSO>.md` (MOC + Mermaid global).
    - Atualizar `mapa-interativo.html` agregando os novos nós, simuladores e questões.
    - Atualizar o status e feedback em `cursos/CURSOS-GRATUITOS.md`.
-5. **GitHub Atualizado por Marco (Micro-Commits Atômicos):**
-   - **1 unidade lógica = 1 commit semântico** (nunca misturar várias entregas em um único commit gigante).
-   - Por lição/página, quebrar em commits limpos e distintos quando aplicável:
-     1. `docs(<curso>): add concept notes for <lição>`
+5. **GitHub Atualizado por Marco (Micro-Commits Atômicos Obrigatórios — Todos os Cursos):**
+   - **1 unidade lógica = 1 commit semântico** (nunca agrupar várias features ou seções no mesmo commit).
+   - **Por lição/página (3 commits separados):**
+     1. `docs(<curso>): add concept notes for <lição>` (resumo + tabela conceitual)
      2. `docs(<curso>): add Mermaid diagram and exam traps for <lição>`
      3. `docs(<curso>): add English interview Q&A and project bridge for <lição>`
-     4. `test(<curso>): add official and simulated questions for <lição>`
-   - Para os extras 110%, fazer 1 commit por artefato: Cheatsheet, Anki CSV, nós no HTML, simulador no HTML, questões no HTML, mapa global e tracker de progresso.
+   - **Por simulado (2 commits separados):**
+     1. `test(<curso>): add official Assessment questions for <módulo>`
+     2. `test(<curso>): add extra simulated questions from transcript for <módulo>`
+   - **No `mapa-interativo.html` (1 commit por feature — nunca misturar):**
+     1. `feat(<curso>): add <módulo> nodes to interactive SVG graph`
+     2. `feat(<curso>): add <módulo> scenarios to interactive lab/advisor`
+     3. `feat(<curso>): add <módulo> questions and filter to interactive quiz`
+     4. `feat(<curso>): add <nova feature 110%> to interactive map` (1 commit por feature nova)
+   - **Nos extras 110% (1 commit por artefato):** Cheatsheet, Anki CSV, Mapa Global (`00-MAPA-*.md`) e Tracker (`cursos/CURSOS-GRATUITOS.md`).
    - `git push` automático ao final de cada batch.
    - Nunca subir `anotacoes/inbox/` (HTMLs brutos ficam locais no `.gitignore`).
 
