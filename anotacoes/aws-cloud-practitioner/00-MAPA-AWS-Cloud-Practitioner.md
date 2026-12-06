@@ -55,3 +55,16 @@ flowchart TD
 19. [[19-Containers-Orquestracao-ECR-ECS-EKS-Fargate]]
 20. [[20-Servicos-Adicionais-Beanstalk-Batch-Lightsail]]
 21. [[21-Simulado-Modulo-3]] (8 oficiais + 4 simuladas)
+
+## Módulo 4 — Going Global
+22. [[22-Intro-Going-Global-e-Escolha-Regions]]
+23. [[23-Edge-Locations-CloudFront-e-Infra-Global]]
+24. [[24-Infraestrutura-como-Codigo-CloudFormation]]
+25. [[25-Simulado-Modulo-4]] (6 oficiais + 3 simuladas)
+
+## Módulo 5 — Networking
+26. [[26-Amazon-VPC-e-Subnets]]
+27. [[27-Conectividade-VPN-Direct-Connect-Client-VPN]]
+28. [[28-Security-Groups-vs-Network-ACLs]]
+29. [[29-Global-Networking-DNS-Route53-CloudFront-Global-Accelerator]]
+30. [[30-Simulado-Modulo-5]] (8 oficiais + 4 simuladas)
