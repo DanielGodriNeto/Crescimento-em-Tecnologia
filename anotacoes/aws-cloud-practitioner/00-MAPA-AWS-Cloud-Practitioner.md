@@ -68,3 +68,11 @@ flowchart TD
 28. [[28-Security-Groups-vs-Network-ACLs]]
 29. [[29-Global-Networking-DNS-Route53-CloudFront-Global-Accelerator]]
 30. [[30-Simulado-Modulo-5]] (8 oficiais + 4 simuladas)
+
+## Módulo 6 — Storage
+31. [[31-Block-Storage-EBS-e-Instance-Store]]
+32. [[32-Object-Storage-Amazon-S3-e-Classes]]
+33. [[33-File-Storage-EFS-e-FSx]]
+34. [[34-Hybrid-Storage-Gateway-e-Elastic-DR]]
+35. [[35-Comparativo-Servicos-de-Storage]]
+36. [[36-Simulado-Modulo-6]] (15 oficiais + 4 simuladas)
