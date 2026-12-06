@@ -12,6 +12,7 @@
    - Todas as questões oficiais capturadas com **resposta correta + justificativa**.
    - **Questões simuladas extras** criadas diretamente a partir do transcrito das aulas para fixação ativa.
 3. **App HTML Interativo do Curso (`mapa-interativo.html`):**
+   - **Estilo visual padrão (Blueprint Mono / AWS HUD):** fundo `#0d1117`, painéis `#161b22`, bordas `#30363d`, grade técnica no canvas, títulos monospace (`Cascadia Code`/`Consolas`), destaque âmbar `#f59e0b` e ciano `#38bdf8`.
    - **Grafo visual clicável** com todos os módulos/lições (ao clicar no nó, exibe resumo, pontos-chave e conexões).
    - **Exemplo / Simulador interativo** aplicando os conceitos do módulo na prática.
    - **Simulado interativo** com placar, feedback imediato e explicação de cada questão.
