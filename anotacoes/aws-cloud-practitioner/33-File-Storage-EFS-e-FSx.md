@@ -22,3 +22,7 @@ flowchart TD
 ## Pegadinha de Prova
 - **Múltiplas EC2 Linux acessando o mesmo sistema de arquivos simultaneamente** = **Amazon EFS**.
 - **SMB + Active Directory + deduplicação + latência sub-milissegundo** = **Amazon FSx for Windows File Server**.
+
+## Ponte 110% (Entrevista EN + Projetos)
+- **Projeto 05 (Suporte Corporativo):** saber que **FSx for Windows File Server** integra nativamente com Active Directory e SMB ajuda diretamente em entrevistas de infra/suporte Windows.
+- **Entrevista EN:** *"EFS vs. FSx for Windows File Server — when to use each?"* → *"EFS for elastic POSIX/NFS Linux workloads shared across multiple EC2 instances; FSx for Windows for SMB, Active Directory integration, and sub-millisecond Windows file shares."*
