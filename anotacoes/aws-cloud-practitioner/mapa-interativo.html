@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mapa Interativo — AWS Cloud Practitioner Essentials (Módulos 1 & 2)</title>
+  <title>Mapa Interativo — AWS Cloud Practitioner Essentials (Módulos 1–5)</title>
   <style>
     :root {
       --paper: #f6f1e7; --ink: #1d1a16; --mute: #635c52; --line: #d9d0bf; --card: #fbf8f1;
@@ -58,14 +58,15 @@
 </head>
 <body>
 <div class="wrap">
-  <div class="eyebrow">AWS Cloud Practitioner Essentials · Módulos 1, 2 &amp; 3 (39%)</div>
+  <div class="eyebrow">AWS Cloud Practitioner Essentials · Módulos 1 a 5 (55%)</div>
   <h1>Mapa Global Interativo &amp; Laboratório</h1>
-  <p class="lead">Grafo clicável dos Módulos 1, 2 e 3, 3 simuladores práticos (Multi-AZ + Latência, Consultor Compute/EC2/Serverless/Containers e Shared Responsibility) e simulado de 34 questões com memória salva e modo <b>Revisar só o que errei</b>.</p>
+  <div style="background:#e5dfd1;border-radius:99px;height:10px;max-width:420px;margin:8px 0 12px;overflow:hidden;"><div style="background:var(--teal);width:55%;height:100%;"></div></div>
+  <p class="lead">Grafo clicável dos Módulos 1–5, simuladores práticos (Multi-AZ + Latência, Consultor AWS, Shared Responsibility) e simulado de <b>46 questões</b> com <b>Modo Prova Cronometrada (CLF-C02)</b> e revisão <b>só do que errei</b>.</p>
 
   <div class="tabs">
-    <button class="tab active" data-tab="grafo">1. Grafo Global (M1 + M2 + M3)</button>
+    <button class="tab active" data-tab="grafo">1. Grafo Global (M1–M5)</button>
     <button class="tab" data-tab="lab">2. Laboratórios Práticos</button>
-    <button class="tab" data-tab="quiz">3. Simulado (34 questões)</button>
+    <button class="tab" data-tab="quiz">3. Simulado &amp; Prova (46 questões)</button>
   </div>
 
   <!-- TAB 1: GRAFO GLOBAL -->
@@ -127,7 +128,7 @@
     </div>
 
     <div class="panel">
-      <h2>Simulador B — Consultor Rápido: Preço EC2 &amp; SQS vs. SNS (Módulo 2)</h2>
+      <h2>Simulador B — Consultor Rápido AWS (Módulos 2, 3, 4 &amp; 5)</h2>
       <label>Escolha o cenário real:
         <select id="ec2-scen" onchange="showAdvice()">
           <option value="startup">Novo app web com tráfego incerto nos primeiros meses</option>
@@ -139,6 +140,11 @@
           <option value="k8s">Guardar imagem Docker + orquestrar Kubernetes + sem gerenciar servidores</option>
           <option value="batch">Rodar milhares de simulações científicas paralelas (protein folding)</option>
           <option value="blog">Hospedar blog simples com tráfego baixo e preço mensal previsível</option>
+          <option value="iac">Implantar app multi-camadas em múltiplas Regions sem erro manual</option>
+          <option value="cvpn">Conectar força de trabalho remota global à VPC com auth avançada</option>
+          <option value="dx">Conexão física dedicada on-premises → VPC com alta banda e consistência</option>
+          <option value="cf">Entregar vídeos de treinamento globalmente com baixa latência</option>
+          <option value="ga">IPs estáticos + roteamento por saúde do endpoint na rede global AWS</option>
         </select>
       </label>
       <div class="status-bar" id="ec2-advice" style="margin-top:12px;"></div>
@@ -154,14 +160,17 @@
   <section id="quiz" class="view">
     <div class="panel">
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:8px;">
-        <h2>Simulado (M1 + M2 + M3) — Placar: <span id="q-score">0</span> / 34</h2>
+        <h2>Simulado (M1–M5) — Placar: <span id="q-score">0</span> / 46 <span id="exam-timer" class="pill acc" style="display:none;margin-left:8px;">10:00</span></h2>
         <div id="q-filters" style="display:flex;flex-wrap:wrap;gap:6px;">
-          <button class="btn-sm active" data-f="all" onclick="renderQuiz('all',this)">Todas (34)</button>
-          <button class="btn-sm" data-f="m1" onclick="renderQuiz('m1',this)">Módulo 1 (12)</button>
-          <button class="btn-sm" data-f="m2" onclick="renderQuiz('m2',this)">Módulo 2 (12)</button>
-          <button class="btn-sm" data-f="m3" onclick="renderQuiz('m3',this)">Módulo 3 (10)</button>
-          <button class="btn-sm" data-f="wrong" onclick="renderQuiz('wrong',this)">Revisar só o que errei</button>
-          <button class="btn-sm" onclick="resetQuiz()">Resetar placar</button>
+          <button class="btn-sm active" data-f="all" onclick="renderQuiz('all',this)">Todas (46)</button>
+          <button class="btn-sm" data-f="m1" onclick="renderQuiz('m1',this)">M1</button>
+          <button class="btn-sm" data-f="m2" onclick="renderQuiz('m2',this)">M2</button>
+          <button class="btn-sm" data-f="m3" onclick="renderQuiz('m3',this)">M3</button>
+          <button class="btn-sm" data-f="m4" onclick="renderQuiz('m4',this)">M4</button>
+          <button class="btn-sm" data-f="m5" onclick="renderQuiz('m5',this)">M5</button>
+          <button class="btn-sm" data-f="wrong" onclick="renderQuiz('wrong',this)">Só o que errei</button>
+          <button class="btn-sm" style="border-color:var(--acc);color:var(--acc);" onclick="startTimedExam()">Modo Prova (10 min)</button>
+          <button class="btn-sm" onclick="resetQuiz()">Resetar</button>
         </div>
       </div>
       <div id="q-list"></div>
@@ -248,7 +257,12 @@ const ADVICE = {
   lambda: "Recomendação: AWS Lambda — compute serverless event-driven que escala automaticamente a cada upload no S3.",
   k8s: "Recomendação: Amazon ECR + Amazon EKS + AWS Fargate — armazena imagem, orquestra Kubernetes e roda sem gerenciar servidores.",
   batch: "Recomendação: AWS Batch — agenda e escala automaticamente milhares de jobs paralelos em lote.",
-  blog: "Recomendação: Amazon Lightsail — pacote simples (compute + storage) com preço mensal previsível."
+  blog: "Recomendação: Amazon Lightsail — pacote simples (compute + storage) com preço mensal previsível.",
+  iac: "Recomendação: AWS CloudFormation (IaC) — provisiona infra multi-Region via código com consistência e zero erro manual.",
+  cvpn: "Recomendação: AWS Client VPN — serviço gerenciado com autenticação avançada para trabalhadores remotos globais.",
+  dx: "Recomendação: AWS Direct Connect — link físico dedicado on-premises → VPC com maior banda e consistência.",
+  cf: "Recomendação: Amazon CloudFront — CDN que faz cache de vídeos e conteúdo estático nas Edge Locations.",
+  ga: "Recomendação: AWS Global Accelerator — IPs estáticos + failover inteligente pela rede global privada da AWS."
 };
 window.showAdvice = () => { document.getElementById('ec2-advice').textContent = ADVICE[document.getElementById('ec2-scen').value]; };
 showAdvice();
@@ -312,7 +326,19 @@ const QUIZ = [
   { mod:"m3", q:"[M3] Milhares de simulações paralelas de protein folding sem tempo real:", opts:["AWS Batch","Amazon Lightsail","AWS Lambda"], ans:0, why:"AWS Batch agenda e escala filas de jobs paralelos em larga escala." },
   { mod:"m3", q:"[M3] Blog simples com tráfego mínimo e preço previsível:", opts:["AWS Fargate","Amazon Lightsail","AWS Batch"], ans:1, why:"Lightsail entrega compute + storage simples com preço previsível." },
   { mod:"m3", q:"[M3 Simulada] O que o AWS Fargate elimina ao rodar ECS/EKS?", opts:["A necessidade de gerenciar instâncias EC2 subjacentes.","O uso de imagens Docker.","O uso de ECR."], ans:0, why:"Fargate é o motor serverless de compute para containers." },
-  { mod:"m3", q:"[M3 Simulada] Vantagem do AWS Elastic Beanstalk?", opts:["Você sobe o código e a AWS provisiona EC2, ELB e Auto Scaling automaticamente.","Substitui o S3.","Só roda jobs batch."], ans:0, why:"Elastic Beanstalk é PaaS que automatiza o provisionamento web." }
+  { mod:"m3", q:"[M3 Simulada] Vantagem do AWS Elastic Beanstalk?", opts:["Você sobe o código e a AWS provisiona EC2, ELB e Auto Scaling automaticamente.","Substitui o S3.","Só roda jobs batch."], ans:0, why:"Elastic Beanstalk é PaaS que automatiza o provisionamento web." },
+  { mod:"m4", q:"[M4] Quais 4 fatores considerar ao escolher uma AWS Region?", opts:["Compliance, proximidade dos clientes, disponibilidade de serviços e preço.","Apenas preço.","Velocidade do Wi-Fi local."], ans:0, why:"Os 4 fatores oficiais: compliance, proximity, feature availability e pricing." },
+  { mod:"m4", q:"[M4] Qual o propósito das AWS Edge Locations?", opts:["Fazer cache de conteúdo perto dos usuários para menor latência.","Substituir Availability Zones.","Rodar bancos relacionais."], ans:0, why:"Edge Locations ficam fora das Regions e aceleram entrega com cache." },
+  { mod:"m4", q:"[M4] Relação correta entre Regions, AZs e Edge Locations:", opts:["Regions têm múltiplas AZs; Edge Locations ficam fora das Regions fazendo cache.","Cada AZ tem 3 Regions.","São todos sinônimos."], ans:0, why:"Edge Locations ficam fora das AWS Regions." },
+  { mod:"m4", q:"[M4] Qual abordagem garante deploy consistente e repetível em múltiplas Regions?", opts:["Console manual.","Infrastructure as Code (IaC) com AWS CloudFormation.","E-mail para o suporte."], ans:1, why:"CloudFormation automatiza e padroniza deploys via código." },
+  { mod:"m5", q:"[M5] Serviço gerenciado com auth avançada para força de trabalho remota global:", opts:["AWS Site-to-Site VPN","AWS Client VPN","AWS Direct Connect"], ans:1, why:"AWS Client VPN conecta trabalhadores remotos individuais com segurança." },
+  { mod:"m5", q:"[M5] Conexão física dedicada on-premises → VPC com maior banda e consistência:", opts:["Internet Gateway","AWS Direct Connect","Amazon CloudFront"], ans:1, why:"Direct Connect é um link físico dedicado fora da internet pública." },
+  { mod:"m5", q:"[M5] Função principal do DNS:", opts:["Traduzir nomes de domínio legíveis em endereços IP.","Filtrar tráfego de EC2.","Criar subnets."], ans:0, why:"DNS resolve domínios para IPs." },
+  { mod:"m5", q:"[M5] Proteção de tráfego de rede na VPC sob responsabilidade do cliente:", opts:["Network ACLs e Security Groups.","Segurança física dos data centers.","Hardware físico."], ans:0, why:"Cliente configura Security Groups e Network ACLs (Security IN the Cloud)." },
+  { mod:"m5", q:"[M5] Entregar vídeos de treinamento e conteúdo estático mundialmente com baixa latência:", opts:["Amazon CloudFront","AWS Direct Connect","Amazon Route 53"], ans:0, why:"CloudFront acelera conteúdo via Edge Locations." },
+  { mod:"m5", q:"[M5] Gerenciar registro de domínios e rotear DNS dentro e fora da AWS:", opts:["Amazon Route 53","AWS Global Accelerator","Amazon CloudFront"], ans:0, why:"Route 53 gerencia domínios, DNS e health checks." },
+  { mod:"m5", q:"[M5] IPs estáticos + roteamento por saúde do endpoint na rede global AWS:", opts:["AWS Global Accelerator","Amazon CloudFront","AWS Client VPN"], ans:0, why:"Global Accelerator fornece IPs estáticos e failover inteligente." },
+  { mod:"m5", q:"[M5 Simulada] Qual firewall da VPC é STATEFUL e atua no nível da instância?", opts:["Security Group","Network ACL","Internet Gateway"], ans:0, why:"Security Group é stateful (nível instância, só Allow); NACL é stateless (subnet, Allow/Deny)." }
 ];
 
 let saved = JSON.parse(localStorage.getItem('aws_ccp_quiz_v2') || '{}');
@@ -333,6 +359,8 @@ window.renderQuiz = (filter, btn) => {
     if (filter === 'm1' && item.mod !== 'm1') return '';
     if (filter === 'm2' && item.mod !== 'm2') return '';
     if (filter === 'm3' && item.mod !== 'm3') return '';
+    if (filter === 'm4' && item.mod !== 'm4') return '';
+    if (filter === 'm5' && item.mod !== 'm5') return '';
     if (filter === 'wrong' && (picked === undefined || picked === item.ans)) return '';
     return `<div class="q-card"><b>${idx + 1}. ${item.q}</b>
       ${item.opts.map((o, oi) => {
@@ -354,6 +382,22 @@ window.resetQuiz = () => {
   saved = {};
   localStorage.removeItem('aws_ccp_quiz_v2');
   renderQuiz('all', document.querySelector('#q-filters [data-f="all"]'));
+};
+let examInterval = null;
+window.startTimedExam = () => {
+  if (examInterval) clearInterval(examInterval);
+  let secs = 600;
+  const el = document.getElementById('exam-timer');
+  el.style.display = 'inline-block';
+  const tick = () => {
+    const m = String(Math.floor(secs / 60)).padStart(2, '0');
+    const s = String(secs % 60).padStart(2, '0');
+    el.textContent = `Prova: ${m}:${s}`;
+    if (secs-- <= 0) { clearInterval(examInterval); el.textContent = 'Tempo esgotado!'; }
+  };
+  tick();
+  examInterval = setInterval(tick, 1000);
+  resetQuiz();
 };
 renderQuiz('all');
 </script>
