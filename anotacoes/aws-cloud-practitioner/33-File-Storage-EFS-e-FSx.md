@@ -1,0 +1,13 @@
+---
+tags: [aws, modulo-6, storage, efs, fsx, file-storage]
+---
+
+# 33. File Storage: Amazon EFS e Amazon FSx
+
+Parte de: [[00-MAPA-AWS-Cloud-Practitioner]]
+
+## Amazon EFS vs. Amazon FSx
+| Serviço | Foco | Características-Chave |
+|---|---|---|
+| **Amazon EFS** (*Elastic File System*) | Sistema de arquivos gerenciado **elástico para Linux (NFS / POSIX)** | Múltiplas instâncias EC2 acessam simultaneamente; cresce e encolhe automaticamente sem planejamento de capacidade |
+| **Amazon FSx** | Sistemas de arquivos gerenciados baseados em tecnologias consagradas | Suporta **Windows File Server** (SMB, Active Directory, deduplicação, latência sub-milissegundo), **Lustre**, **OpenZFS** e **NetApp ONTAP** |
