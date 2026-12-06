@@ -67,3 +67,23 @@ Qual afirmação melhor descreve o AWS Elastic Disaster Recovery?
 ### Q15. Migração Gradual de Arquivos Locais para S3 com Cache Local ([[34-Hybrid-Storage-Gateway-e-Elastic-DR]])
 Indústria quer migrar desenhos de engenharia on-premises gradualmente para a AWS mantendo acesso local de baixa latência. Qual serviço?
 <details><summary>Ver resposta</summary><b>Resposta:</b> <b>AWS Storage Gateway – File Gateway</b>.</details>
+
+---
+
+## Parte B — Questões Simuladas Inéditas (4 Questões)
+
+### S1. O Que Acontece com Dados no Instance Store ao Parar a EC2? ([[31-Block-Storage-EBS-e-Instance-Store]])
+Uma instância EC2 usando Instance Store é parada (*stopped*) para manutenção. Os dados gravados no Instance Store são mantidos?
+<details><summary>Ver resposta</summary><b>Resposta:</b> <b>Não.</b> O EC2 Instance Store é temporário; dados que precisam persistir devem ficar em <b>Amazon EBS</b> ou <b>Amazon S3</b>.</details>
+
+### S2. Reduzir Custo de Logs Antigos no S3 Automaticamente ([[32-Object-Storage-Amazon-S3-e-Classes]])
+Qual recurso do Amazon S3 move objetos automaticamente para classes mais baratas após 30 ou 90 dias?
+<details><summary>Ver resposta</summary><b>Resposta:</b> <b>S3 Lifecycle Policies</b>.</details>
+
+### S3. EFS vs. EBS para Compartilhamento Multi-EC2 ([[33-File-Storage-EFS-e-FSx]])
+Por que escolher Amazon EFS em vez de Amazon EBS quando 10 instâncias EC2 Linux precisam ler e gravar no mesmo diretório simultaneamente?
+<details><summary>Ver resposta</summary><b>Resposta:</b> O <b>Amazon EFS</b> é um sistema de arquivos de rede (NFS) compartilhado e elástico projetado para acesso concorrente de múltiplas EC2.</details>
+
+### S4. File Gateway vs. Elastic Disaster Recovery ([[34-Hybrid-Storage-Gateway-e-Elastic-DR]])
+Qual a diferença principal entre AWS Storage Gateway (File Gateway) e AWS Elastic Disaster Recovery?
+<details><summary>Ver resposta</summary><b>Resposta:</b> <b>File Gateway</b> dá interface local de arquivos ao S3 com cache; <b>Elastic DR</b> faz replicação contínua para recuperação rápida <i>point-in-time</i> de aplicações inteiras após um desastre.</details>
