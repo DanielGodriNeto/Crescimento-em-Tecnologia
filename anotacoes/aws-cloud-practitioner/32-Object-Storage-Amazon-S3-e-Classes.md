@@ -21,3 +21,7 @@ flowchart LR
 
 ## Pegadinha de Prova
 - **Precificação das S3 Storage Classes:** não depende apenas da Region — varia por **custo/GB + taxas de retrieval + duração mínima de armazenamento**.
+
+## Ponte 110% (Entrevista EN + Projetos)
+- **Projeto 01 & 04:** usar bucket S3 (via `boto3`) para armazenar uploads/backups da API SaaS e arquivos brutos da camada Bronze no Pipeline de Dados.
+- **Entrevista EN:** *"How do you optimize S3 storage costs for media assets with changing access patterns?"* → *"Apply S3 Lifecycle policies to automatically transition older objects to infrequent-access or Glacier storage classes."*
