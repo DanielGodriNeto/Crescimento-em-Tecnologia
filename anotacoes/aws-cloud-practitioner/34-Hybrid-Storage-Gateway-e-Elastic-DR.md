@@ -20,3 +20,7 @@ flowchart LR
 
 ## Pegadinha de Prova
 - **Migrar arquivos locais gradualmente para S3 mantendo acesso local de baixa latência** = **AWS Storage Gateway – File Gateway**.
+
+## Ponte 110% (Entrevista EN + Projetos)
+- **Projeto 05 (Backup & DR):** conectar o conceito de RTO/RPO do seu script de restore ao **AWS Elastic Disaster Recovery** (replicação contínua point-in-time).
+- **Entrevista EN:** *"How can an on-premises team adopt S3 gradually without breaking local file workflows?"* → *"Deploy AWS Storage Gateway (File Gateway) to expose S3 as a local file interface with low-latency caching."*
