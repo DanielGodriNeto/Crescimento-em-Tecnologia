@@ -25,3 +25,6 @@ flowchart TD
 
 ## Pegadinha de Prova
 - **EBS** anexa a 1 EC2 por vez (Block); **EFS** é compartilhado por múltiplas EC2 Linux simultaneamente (File); **S3** é acessado via web/URLs (Object).
+
+## Ponte 110% (Entrevista EN)
+- **Entrevista EN:** *"Block vs. Object vs. File storage on AWS?"* → *"Block (EBS/Instance Store) for EC2 OS/DB volumes; Object (S3) for unlimited web-accessible files and backups; File (EFS/FSx) for shared network file systems."*
