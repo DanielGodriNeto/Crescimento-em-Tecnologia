@@ -166,14 +166,15 @@
   <section id="quiz" class="view">
     <div class="panel">
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:8px;">
-        <h2>Simulado (M1–M5) — Placar: <span id="q-score">0</span> / 46 <span id="exam-timer" class="pill acc" style="display:none;margin-left:8px;">10:00</span></h2>
+        <h2>Simulado (M1–M6) — Placar: <span id="q-score">0</span> / 56 <span id="exam-timer" class="pill acc" style="display:none;margin-left:8px;">10:00</span></h2>
         <div id="q-filters" style="display:flex;flex-wrap:wrap;gap:6px;">
-          <button class="btn-sm active" data-f="all" onclick="renderQuiz('all',this)">Todas (46)</button>
+          <button class="btn-sm active" data-f="all" onclick="renderQuiz('all',this)">Todas (56)</button>
           <button class="btn-sm" data-f="m1" onclick="renderQuiz('m1',this)">M1</button>
           <button class="btn-sm" data-f="m2" onclick="renderQuiz('m2',this)">M2</button>
           <button class="btn-sm" data-f="m3" onclick="renderQuiz('m3',this)">M3</button>
           <button class="btn-sm" data-f="m4" onclick="renderQuiz('m4',this)">M4</button>
           <button class="btn-sm" data-f="m5" onclick="renderQuiz('m5',this)">M5</button>
+          <button class="btn-sm" data-f="m6" onclick="renderQuiz('m6',this)">M6</button>
           <button class="btn-sm" data-f="wrong" onclick="renderQuiz('wrong',this)">Só o que errei</button>
           <button class="btn-sm" style="border-color:var(--acc);color:var(--acc);" onclick="startTimedExam()">Modo Prova (10 min)</button>
           <button class="btn-sm" onclick="resetQuiz()">Resetar</button>
@@ -350,7 +351,17 @@ const QUIZ = [
   { mod:"m5", q:"[M5] Entregar vídeos de treinamento e conteúdo estático mundialmente com baixa latência:", opts:["Amazon CloudFront","AWS Direct Connect","Amazon Route 53"], ans:0, why:"CloudFront acelera conteúdo via Edge Locations." },
   { mod:"m5", q:"[M5] Gerenciar registro de domínios e rotear DNS dentro e fora da AWS:", opts:["Amazon Route 53","AWS Global Accelerator","Amazon CloudFront"], ans:0, why:"Route 53 gerencia domínios, DNS e health checks." },
   { mod:"m5", q:"[M5] IPs estáticos + roteamento por saúde do endpoint na rede global AWS:", opts:["AWS Global Accelerator","Amazon CloudFront","AWS Client VPN"], ans:0, why:"Global Accelerator fornece IPs estáticos e failover inteligente." },
-  { mod:"m5", q:"[M5 Simulada] Qual firewall da VPC é STATEFUL e atua no nível da instância?", opts:["Security Group","Network ACL","Internet Gateway"], ans:0, why:"Security Group é stateful (nível instância, só Allow); NACL é stateless (subnet, Allow/Deny)." }
+  { mod:"m5", q:"[M5 Simulada] Qual firewall da VPC é STATEFUL e atua no nível da instância?", opts:["Security Group","Network ACL","Internet Gateway"], ans:0, why:"Security Group é stateful (nível instância, só Allow); NACL é stateless (subnet, Allow/Deny)." },
+  { mod:"m6", q:"[M6] Qual afirmação melhor descreve o Amazon EBS?", opts:["Cache em memória.","Storage temporário perdido ao parar EC2.","Block storage persistente anexado a instâncias EC2."], ans:2, why:"EBS fornece volumes em bloco persistentes que sobrevivem ao stop/terminate." },
+  { mod:"m6", q:"[M6] Dados temporários de ML exigindo máximo I/O (perdem-se ao parar a EC2):", opts:["Amazon EC2 Instance Store","Amazon EBS","Amazon S3"], ans:0, why:"Instance Store é fisicamente anexado ao host com máximo I/O, mas temporário." },
+  { mod:"m6", q:"[M6] Backups regulares point-in-time e ambientes duplicados de volumes EBS:", opts:["EBS Snapshots","Amazon EFS","Amazon FSx"], ans:0, why:"EBS Snapshots criam cópias point-in-time (completas/incrementais) para backup e DR." },
+  { mod:"m6", q:"[M6] Distribuir imagens/vídeos com capacidade ilimitada, URLs e lifecycle:", opts:["Amazon S3","Amazon EBS","Amazon EFS"], ans:0, why:"S3 é object storage ilimitado com URLs, controle de acesso e lifecycle." },
+  { mod:"m6", q:"[M6] Do que depende a precificação das S3 Storage Classes?", opts:["Custo/GB, taxas de retrieval e duração mínima de armazenamento.","Todas custam igual.","Apenas da Region."], ans:0, why:"Cada classe varia em custo/GB, taxa de recuperação e duração mínima." },
+  { mod:"m6", q:"[M6] File system Linux (NFS/POSIX) elástico compartilhado por múltiplas EC2:", opts:["Amazon EBS","Amazon EFS","Amazon S3"], ans:1, why:"EFS cresce/encolhe automaticamente e é acessado simultaneamente por várias EC2 Linux." },
+  { mod:"m6", q:"[M6] File shares Windows com SMB, Active Directory, deduplicação e latência sub-ms:", opts:["Amazon EFS","Amazon FSx for Windows File Server","AWS Storage Gateway"], ans:1, why:"FSx for Windows File Server é totalmente gerenciado para workloads Windows/SMB/AD." },
+  { mod:"m6", q:"[M6] Migrar arquivos locais gradualmente para S3 mantendo cache local de baixa latência:", opts:["AWS Storage Gateway – File Gateway","Amazon S3 Glacier","Amazon EBS"], ans:0, why:"File Gateway expõe S3 como interface de arquivos local com cache." },
+  { mod:"m6", q:"[M6] Minimizar downtime e perda de dados com recuperação rápida point-in-time:", opts:["AWS Elastic Disaster Recovery","Amazon S3","Amazon Route 53"], ans:0, why:"Elastic DR usa replicação contínua para recuperação rápida com mínimo downtime." },
+  { mod:"m6", q:"[M6 Simulada] Qual recurso move objetos no S3 automaticamente para classes mais baratas?", opts:["S3 Lifecycle Policies","EBS Snapshots","Security Groups"], ans:0, why:"S3 Lifecycle automatiza transição e expiração de objetos." }
 ];
 
 let saved = JSON.parse(localStorage.getItem('aws_ccp_quiz_v2') || '{}');
@@ -373,6 +384,7 @@ window.renderQuiz = (filter, btn) => {
     if (filter === 'm3' && item.mod !== 'm3') return '';
     if (filter === 'm4' && item.mod !== 'm4') return '';
     if (filter === 'm5' && item.mod !== 'm5') return '';
+    if (filter === 'm6' && item.mod !== 'm6') return '';
     if (filter === 'wrong' && (picked === undefined || picked === item.ans)) return '';
     return `<div class="q-card"><b>${idx + 1}. ${item.q}</b>
       ${item.opts.map((o, oi) => {
