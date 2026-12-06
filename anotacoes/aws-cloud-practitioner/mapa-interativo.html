@@ -128,7 +128,7 @@
     </div>
 
     <div class="panel">
-      <h2>Simulador B — Consultor Rápido AWS (Módulos 2, 3, 4 &amp; 5)</h2>
+      <h2>Simulador B — Consultor Rápido AWS (Módulos 2 a 6)</h2>
       <label>Escolha o cenário real:
         <select id="ec2-scen" onchange="showAdvice()">
           <option value="startup">Novo app web com tráfego incerto nos primeiros meses</option>
@@ -145,6 +145,12 @@
           <option value="dx">Conexão física dedicada on-premises → VPC com alta banda e consistência</option>
           <option value="cf">Entregar vídeos de treinamento globalmente com baixa latência</option>
           <option value="ga">IPs estáticos + roteamento por saúde do endpoint na rede global AWS</option>
+          <option value="ebs">Block storage persistente para EC2 com snapshots point-in-time</option>
+          <option value="istore">Dados temporários de ML exigindo máximo I/O (perdem-se ao parar EC2)</option>
+          <option value="efs">Sistema de arquivos Linux (NFS) compartilhado por múltiplas EC2</option>
+          <option value="fsx">Compartilhamento Windows com SMB, Active Directory e deduplicação</option>
+          <option value="fgw">Migrar arquivos locais gradualmente para S3 mantendo cache local</option>
+          <option value="drs">Recuperação rápida point-in-time com replicação contínua contra desastres</option>
         </select>
       </label>
       <div class="status-bar" id="ec2-advice" style="margin-top:12px;"></div>
@@ -262,7 +268,13 @@ const ADVICE = {
   cvpn: "Recomendação: AWS Client VPN — serviço gerenciado com autenticação avançada para trabalhadores remotos globais.",
   dx: "Recomendação: AWS Direct Connect — link físico dedicado on-premises → VPC com maior banda e consistência.",
   cf: "Recomendação: Amazon CloudFront — CDN que faz cache de vídeos e conteúdo estático nas Edge Locations.",
-  ga: "Recomendação: AWS Global Accelerator — IPs estáticos + failover inteligente pela rede global privada da AWS."
+  ga: "Recomendação: AWS Global Accelerator — IPs estáticos + failover inteligente pela rede global privada da AWS.",
+  ebs: "Recomendação: Amazon EBS + EBS Snapshots — volumes de bloco persistentes, redimensionáveis e com backups point-in-time.",
+  istore: "Recomendação: Amazon EC2 Instance Store — armazenamento temporário no host físico com máxima performance de I/O.",
+  efs: "Recomendação: Amazon EFS — file system elástico Linux (NFS/POSIX) compartilhado simultaneamente por várias EC2.",
+  fsx: "Recomendação: Amazon FSx for Windows File Server — SMB, Active Directory, deduplicação e latência sub-milissegundo.",
+  fgw: "Recomendação: AWS Storage Gateway (File Gateway) — interface local de arquivos para S3 com cache de baixa latência.",
+  drs: "Recomendação: AWS Elastic Disaster Recovery — replicação contínua e recuperação rápida point-in-time com mínimo downtime."
 };
 window.showAdvice = () => { document.getElementById('ec2-advice').textContent = ADVICE[document.getElementById('ec2-scen').value]; };
 showAdvice();
