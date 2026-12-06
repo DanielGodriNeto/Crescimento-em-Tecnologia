@@ -37,3 +37,9 @@ Parte de: [[00-MAPA-AWS-Cloud-Practitioner]]
 - **Conectividade:** **Site-to-Site VPN** (túnel via internet) | **AWS Client VPN** (trabalhadores remotos + auth avançada) | **AWS Direct Connect** (link físico dedicado, mais banda e consistência).
 - **Firewall VPC (cliente gerencia):** **Security Group** (nível instância, **stateful**, só *Allow*) | **Network ACL** (nível subnet, **stateless**, *Allow + Deny*).
 - **Global Networking:** **Route 53** (DNS + registro de domínios AWS e fora) | **CloudFront** (CDN cache vídeos/estático) | **Global Accelerator** (IPs estáticos + failover por saúde do endpoint na rede global AWS).
+
+## Módulo 6 — Storage
+- **Block Storage:** **Amazon EBS** (persistente para EC2, redimensionável, **EBS Snapshots** point-in-time) | **EC2 Instance Store** (temporário no host físico, **máximo I/O**, perde ao parar/terminar).
+- **Object Storage:** **Amazon S3** (ilimitado, URLs/buckets) | **Storage Classes** (custo/GB + retrieval + duração mínima) | **S3 Lifecycle** (transição automática para Glacier).
+- **File Storage:** **Amazon EFS** (Linux NFS/POSIX elástico compartilhado por múltiplas EC2) | **Amazon FSx** (Windows File Server SMB/AD/deduplicação, Lustre, OpenZFS, NetApp ONTAP).
+- **Hybrid & DR:** **AWS Storage Gateway – File Gateway** (interface local de arquivos para S3 com cache) | **AWS Elastic Disaster Recovery** (replicação contínua e recuperação point-in-time rápida).
