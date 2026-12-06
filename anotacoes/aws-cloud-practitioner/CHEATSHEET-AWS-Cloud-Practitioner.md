@@ -26,3 +26,14 @@ Parte de: [[00-MAPA-AWS-Cloud-Practitioner]]
 - **AWS Lambda:** *event-driven* (ex.: upload no S3 → processa imagem automaticamente). Não usar para BD relacional ou HPC de horas.
 - **Containers (consistência dev→staging→prod):** **ECR** (armazena imagens) | **ECS** (orquestrador AWS) | **EKS** (Kubernetes) | **Fargate** (compute serverless para containers sem gerenciar EC2).
 - **Compute Adicional:** **Elastic Beanstalk** (PaaS — sobe código, AWS cria EC2/ELB/ASG) | **AWS Batch** (milhares de jobs paralelos, ex.: *protein folding*) | **Amazon Lightsail** (blog/site pequeno com preço mensal previsível).
+
+## Módulo 4 — Going Global
+- **4 Fatores de Escolha de Region:** **Compliance** | **Proximidade (Latência)** | **Disponibilidade de Serviços** | **Preço**.
+- **Edge Locations:** ficam **fora das Regions** e fazem **cache** de conteúdo perto do usuário (CloudFront).
+- **AWS CloudFormation (IaC):** provisiona infraestrutura via código (YAML/JSON) com automação, consistência e repetibilidade multi-Region.
+
+## Módulo 5 — Networking
+- **VPC & Subnets:** rede virtual isolada; **Public Subnet** (rota para **Internet Gateway**) vs. **Private Subnet** (sem acesso direto da internet).
+- **Conectividade:** **Site-to-Site VPN** (túnel via internet) | **AWS Client VPN** (trabalhadores remotos + auth avançada) | **AWS Direct Connect** (link físico dedicado, mais banda e consistência).
+- **Firewall VPC (cliente gerencia):** **Security Group** (nível instância, **stateful**, só *Allow*) | **Network ACL** (nível subnet, **stateless**, *Allow + Deny*).
+- **Global Networking:** **Route 53** (DNS + registro de domínios AWS e fora) | **CloudFront** (CDN cache vídeos/estático) | **Global Accelerator** (IPs estáticos + failover por saúde do endpoint na rede global AWS).
