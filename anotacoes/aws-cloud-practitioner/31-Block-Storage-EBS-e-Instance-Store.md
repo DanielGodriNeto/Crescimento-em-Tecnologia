@@ -21,3 +21,7 @@ flowchart LR
 ## Pegadinha de Prova
 - **Dados temporários de ML com máximo I/O (perdem-se ao parar EC2)** = **EC2 Instance Store**.
 - **Volume persistente + redimensionar sem parar + backups incrementais** = **Amazon EBS + EBS Snapshots**.
+
+## Ponte 110% (Entrevista EN + Projetos)
+- **Projeto 01 & 05:** volumes EBS persistentes para a instância EC2 + snapshots automatizados como camada extra de DR além do `pg_dump`.
+- **Entrevista EN:** *"When would you choose EC2 Instance Store over Amazon EBS?"* → *"For temporary, high-I/O scratch data like ML training buffers that do not need to survive instance stop or termination."*
