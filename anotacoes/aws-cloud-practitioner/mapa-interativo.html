@@ -6,54 +6,61 @@
   <title>Mapa Interativo — AWS Cloud Practitioner Essentials (Módulos 1–6)</title>
   <style>
     :root {
-      --paper: #f6f1e7; --ink: #1d1a16; --mute: #635c52; --line: #d9d0bf; --card: #fbf8f1;
-      --acc: #c9462a; --teal: #0f7b6c; --ok-bg: #d9ebe5; --bad-bg: #f6d7cf;
+      --paper: #0d1117; --ink: #e6edf3; --mute: #8b949e; --line: #30363d; --card: #161b22;
+      --acc: #f59e0b; --teal: #38bdf8; --ok-bg: rgba(16,185,129,0.14); --bad-bg: rgba(248,81,73,0.14);
+      --font-mono: "Cascadia Code", Consolas, monospace;
     }
     * { box-sizing: border-box; }
-    body { margin: 0; background: var(--paper); color: var(--ink); font: 15px/1.55 "Segoe UI", system-ui, sans-serif; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; }
     .wrap { max-width: 1220px; margin: 0 auto; padding: 30px 20px 72px; }
-    h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; margin: 0 0 8px; }
-    .eyebrow { font-size: 0.76rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--acc); margin-bottom: 6px; }
+    h1, h2, h3 { font-family: var(--font-mono); margin: 0 0 8px; letter-spacing: -0.02em; }
+    .eyebrow { font: 700 0.76rem var(--font-mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--acc); margin-bottom: 6px; }
     .lead { color: var(--mute); max-width: 78ch; margin: 0 0 20px; }
-    .tabs { display: flex; flex-wrap: wrap; gap: 8px; border-bottom: 2px solid var(--ink); padding-bottom: 12px; margin-bottom: 22px; }
-    .tab { border: 1.5px solid var(--ink); background: transparent; color: var(--ink); padding: 8px 16px; border-radius: 99px; font: 600 0.88rem inherit; cursor: pointer; }
-    .tab.active { background: var(--ink); color: var(--paper); }
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 22px; }
+    .tab { border: 1px solid var(--line); background: var(--card); color: var(--mute); padding: 8px 16px; border-radius: 6px; font: 600 0.85rem var(--font-mono); cursor: pointer; transition: 0.15s; }
+    .tab.active { background: rgba(245,158,11,0.14); color: var(--acc); border-color: var(--acc); }
     .view { display: none; }
     .view.active { display: block; }
     .panel { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 18px 20px; margin-bottom: 18px; }
     .graph-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 18px; align-items: start; }
     @media (max-width: 880px) { .graph-grid { grid-template-columns: 1fr; } }
-    svg.graph { width: 100%; height: 470px; background: #fffdf8; border: 1px solid var(--line); border-radius: 8px; }
+    svg.graph {
+      width: 100%; height: 470px; background-color: #0d1117;
+      background-image: linear-gradient(to right, rgba(48,54,61,0.32) 1px, transparent 1px), linear-gradient(to bottom, rgba(48,54,61,0.32) 1px, transparent 1px);
+      background-size: 22px 22px; border: 1px solid var(--line); border-radius: 8px;
+    }
     .node { cursor: pointer; outline: none; }
-    .node rect { fill: var(--card); stroke: var(--ink); stroke-width: 1.7; rx: 8; transition: fill 0.15s; }
+    .node rect { fill: #161b22; stroke: #30363d; stroke-width: 1.6; rx: 6; transition: fill 0.15s, stroke 0.15s; }
     .node.m2 rect { stroke: var(--teal); }
-    .node.active rect { fill: var(--ink); }
-    .node.m2.active rect { fill: var(--teal); }
-    .node text { font: 600 11.5px "Segoe UI", sans-serif; fill: var(--ink); pointer-events: none; }
-    .node.active text { fill: var(--paper); }
-    .edge { stroke: #9e9587; stroke-width: 1.5; fill: none; }
-    .pill { display: inline-block; font-size: 0.75rem; font-weight: 700; padding: 2px 8px; border-radius: 99px; background: #ede6d6; margin: 2px 4px 2px 0; }
-    .pill.teal { background: var(--ok-bg); color: #0b4f45; }
-    .pill.acc { background: var(--bad-bg); color: #7a2110; }
+    .node:hover rect { stroke: var(--acc); }
+    .node.active rect { fill: rgba(245,158,11,0.18); stroke: var(--acc); }
+    .node.m2.active rect { fill: rgba(56,189,248,0.18); stroke: var(--teal); }
+    .node text { font: 600 11.5px var(--font-mono); fill: var(--ink); pointer-events: none; }
+    .node.active text { fill: #ffffff; }
+    .edge { stroke: #484f58; stroke-width: 1.4; fill: none; }
+    .pill { display: inline-block; font: 700 0.74rem var(--font-mono); padding: 3px 9px; border-radius: 4px; background: #21262d; color: var(--ink); margin: 2px 4px 2px 0; }
+    .pill.teal { background: rgba(56,189,248,0.14); color: var(--teal); }
+    .pill.acc { background: rgba(245,158,11,0.15); color: var(--acc); }
     .az-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 12px 0; }
-    .az-box { border: 2px solid var(--teal); background: var(--ok-bg); border-radius: 8px; padding: 12px; cursor: pointer; text-align: center; }
-    .az-box.down { border-color: var(--acc); background: var(--bad-bg); }
+    .az-box { border: 1.5px solid #10b981; background: var(--ok-bg); color: var(--ink); border-radius: 8px; padding: 12px; cursor: pointer; text-align: center; font-family: var(--font-mono); }
+    .az-box.down { border-color: #f85149; background: var(--bad-bg); }
     .az-box b { display: block; margin-bottom: 3px; }
-    .status-bar { padding: 10px 14px; border-radius: 6px; font-weight: 600; background: var(--ok-bg); color: #0b4f45; margin-top: 10px; }
-    .status-bar.warn { background: #f3e4bd; color: #664404; }
-    .status-bar.err { background: var(--bad-bg); color: #7a2110; }
+    .status-bar { padding: 10px 14px; border-radius: 6px; font: 600 0.88rem var(--font-mono); background: var(--ok-bg); color: #34d399; border: 1px solid rgba(16,185,129,0.35); margin-top: 10px; }
+    .status-bar.warn { background: rgba(245,158,11,0.14); color: var(--acc); border-color: rgba(245,158,11,0.35); }
+    .status-bar.err { background: var(--bad-bg); color: #f85149; border-color: rgba(248,81,73,0.35); }
     .srm-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; padding: 9px 0; border-bottom: 1px solid var(--line); }
-    .btn-sm { border: 1.5px solid var(--ink); background: var(--card); color: var(--ink); padding: 5px 11px; border-radius: 6px; font: 600 0.82rem inherit; cursor: pointer; }
-    .btn-sm.active { background: var(--ink); color: var(--paper); }
-    .btn-sm.ok { background: var(--teal); border-color: var(--teal); color: #fff; }
-    .btn-sm.bad { background: var(--acc); border-color: var(--acc); color: #fff; }
+    .btn-sm { border: 1px solid var(--line); background: #21262d; color: var(--ink); padding: 5px 11px; border-radius: 6px; font: 600 0.8rem var(--font-mono); cursor: pointer; }
+    .btn-sm.active { background: rgba(245,158,11,0.16); color: var(--acc); border-color: var(--acc); }
+    .btn-sm.ok { background: #10b981; border-color: #10b981; color: #09090b; }
+    .btn-sm.bad { background: #f85149; border-color: #f85149; color: #fff; }
     .q-card { border-bottom: 1px solid var(--line); padding: 14px 0; }
-    .opt { display: block; width: 100%; text-align: left; margin: 6px 0; padding: 9px 12px; border: 1px solid var(--line); border-radius: 6px; background: #fffdf8; cursor: pointer; font: inherit; }
-    .opt.correct { background: var(--ok-bg); border-color: var(--teal); font-weight: 600; }
-    .opt.wrong { background: var(--bad-bg); border-color: var(--acc); }
+    .opt { display: block; width: 100%; text-align: left; margin: 6px 0; padding: 9px 12px; border: 1px solid var(--line); border-radius: 6px; background: #0d1117; color: var(--ink); cursor: pointer; font: inherit; }
+    .opt:hover { border-color: var(--acc); }
+    .opt.correct { background: var(--ok-bg); border-color: #10b981; font-weight: 600; color: #6ee7b7; }
+    .opt.wrong { background: var(--bad-bg); border-color: #f85149; color: #fca5a5; }
     .rationale { margin-top: 8px; font-size: 0.88rem; color: var(--mute); display: none; }
     .rationale.show { display: block; }
-    select { padding: 6px 10px; border: 1.5px solid var(--ink); border-radius: 6px; background: #fffdf8; font: inherit; }
+    select { padding: 6px 10px; border: 1px solid var(--line); border-radius: 6px; background: #0d1117; color: var(--ink); font: inherit; }
   </style>
 </head>
 <body>
