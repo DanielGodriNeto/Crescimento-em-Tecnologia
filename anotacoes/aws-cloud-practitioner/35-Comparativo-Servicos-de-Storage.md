@@ -14,3 +14,14 @@ Parte de: [[00-MAPA-AWS-Cloud-Practitioner]]
 - **Compartilhamento Windows (SMB + Active Directory + deduplicação):** [[33-File-Storage-EFS-e-FSx|Amazon FSx for Windows File Server]]
 - **Migração gradual on-premises → S3 com cache local:** [[34-Hybrid-Storage-Gateway-e-Elastic-DR|AWS Storage Gateway (File Gateway)]]
 - **Recuperação rápida point-in-time contra desastres:** [[34-Hybrid-Storage-Gateway-e-Elastic-DR|AWS Elastic Disaster Recovery]]
+
+```mermaid
+flowchart TD
+    S["Qual tipo de Storage?"] --> B["Block: EBS (persistente) / Instance Store (temp)"]
+    S --> O["Object: Amazon S3 (ilimitado, URLs, Lifecycle)"]
+    S --> F["File: EFS (Linux NFS) / FSx (Windows SMB, Lustre)"]
+    S --> H["Hybrid & DR: Storage Gateway / Elastic DR"]
+```
+
+## Pegadinha de Prova
+- **EBS** anexa a 1 EC2 por vez (Block); **EFS** é compartilhado por múltiplas EC2 Linux simultaneamente (File); **S3** é acessado via web/URLs (Object).
