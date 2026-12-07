@@ -43,3 +43,12 @@ Parte de: [[00-MAPA-AWS-Cloud-Practitioner]]
 - **Object Storage:** **Amazon S3** (ilimitado, URLs/buckets) | **Storage Classes** (custo/GB + retrieval + duração mínima) | **S3 Lifecycle** (transição automática para Glacier).
 - **File Storage:** **Amazon EFS** (Linux NFS/POSIX elástico compartilhado por múltiplas EC2) | **Amazon FSx** (Windows File Server SMB/AD/deduplicação, Lustre, OpenZFS, NetApp ONTAP).
 - **Hybrid & DR:** **AWS Storage Gateway – File Gateway** (interface local de arquivos para S3 com cache) | **AWS Elastic Disaster Recovery** (replicação contínua e recuperação point-in-time rápida).
+
+## Módulos 7 a 13 — Databases, AI/ML, Security, Monitoring, Pricing, Migration & Well-Architected
+- **Databases (M7):** **RDS/Aurora** (SQL relacional) | **DynamoDB** (NoSQL serverless ms) | **Redshift** (Data Warehouse/BI) | **ElastiCache** (Redis/Memcached) | **AWS DMS** (migração mínimo downtime).
+- **AI/ML & Analytics (M8):** **Bedrock** (GenAI Foundation Models via API) | **SageMaker** (treinar/hospedar ML) | **Athena** (SQL serverless no S3) | **Glue** (ETL serverless) | **QuickSight** (BI) | **Kinesis** (streaming).
+- **Security (M9):** **IAM** (Least Privilege + MFA + Roles, nunca root) | **Organizations/SCPs** | **KMS** (chaves) | **Shield** (DDoS) | **WAF** (SQLi/XSS) | **GuardDuty** (ameaças) | **Inspector** (vulnerabilidades) | **Artifact** (relatórios compliance).
+- **Monitoring (M10):** **CloudWatch** (métricas/alarmes) | **CloudTrail** (auditoria API: quem fez o quê) | **AWS Config** (histórico/compliance) | **Trusted Advisor** (boas práticas).
+- **Pricing & Support (M11):** **Pricing Calculator** (estimar antes) | **Cost Explorer** (analisar) | **AWS Budgets** (alertas) | **Support:** Basic → Developer → Business (24/7 + full Trusted Advisor) → Enterprise (TAM + <15 min).
+- **Migration (M12):** **AWS CAF** (6 perspectivas: Business/People/Governance + Platform/Security/Operations) | **6 Rs** (Rehost/Lift&Shift, Replatform, Refactor, Repurchase, Retire, Retain) | **Snow Family** (Snowcone/Snowball/Snowmobile).
+- **Well-Architected (M13 — 6 Pilares):** Operational Excellence, Security, Reliability, Performance Efficiency, Cost Optimization, Sustainability.
