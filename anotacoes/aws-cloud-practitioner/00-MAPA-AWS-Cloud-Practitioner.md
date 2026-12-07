@@ -76,3 +76,15 @@ flowchart TD
 34. [[34-Hybrid-Storage-Gateway-e-Elastic-DR]]
 35. [[35-Comparativo-Servicos-de-Storage]]
 36. [[36-Simulado-Modulo-6]] (15 oficiais + 4 simuladas)
+
+## Módulos 7 a 13 — Conclusão (100% · Certificado Emitido)
+37. [[37-Modulo-07-Databases-RDS-Aurora-DynamoDB-Redshift]]
+38. [[38-Modulo-08-AIML-e-Data-Analytics]]
+39. [[39-Modulo-09-Security-IAM-KMS-Shield-WAF-GuardDuty]]
+40. [[40-Modulo-10-Monitoring-Compliance-Governance]]
+41. [[41-Modulo-11-Pricing-and-Support]]
+42. [[42-Modulo-12-Migrating-to-the-AWS-Cloud]]
+43. [[43-Modulo-13-Well-Architected-Framework]]
+
+## Certificado de Conclusão
+![Certificado AWS Cloud Practitioner Essentials](aws-cloud-practitioner-certificate.png)
