@@ -22,3 +22,7 @@ Repositório central para acompanhar a evolução técnica, fechar os **68 gaps 
 1. Sempre que avançar em um curso ou projeto, atualize o bloco **Feedback & Anotações** no respectivo `.md`.
 2. Salve evidências (prints, certificados, métricas de testes) em `anotacoes/`.
 3. Quando quiser continuar a saga, basta abrir este folder e pedir para revisar seus feedbacks, atualizar os currículos e definir a próxima rodada.
+
+## Estado e próximo passo
+- Estado: ativo. Último commit em 2026-12-13.
+- Próximo passo: publicar o mural retroativo de badges dos cursos concluídos; depois seguir a fila de cursos listada em `anotacoes/HANDOFF-CATALOGACAO.md`.
