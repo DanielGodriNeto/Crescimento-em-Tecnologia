@@ -1,13 +1,9 @@
 # Handoff — Catalogação de Certificações & Badges (Próximo Chat)
 
-## 1. Contexto & Objetivo Imediato
-Iniciar a catalogação do **`HackerRank-SQL-Basic`** no **Modo B (Só Prova / Zero Leak)** definido na Seção 5 de [CATALOGAR-CURSOS.md](../CATALOGAR-CURSOS.md).
-
-- **Repositório a criar:** público em `~/Documents/Github/HackerRank-SQL-Basic` (`gh repo create HackerRank-SQL-Basic --public --source=. --remote=origin`).
-- **Entradas locais já disponíveis:**
-  - PDF oficial: `~/Downloads/sql_basic certificate (1).pdf`
-  - HTML da credencial: `~/Downloads/inbox-cursos/20261209-191016_hackerrank.html`
-  - URL de verificação oficial: `https://www.hackerrank.com/certificates/fd42fbe736e7`
+## 1. Contexto & Estado Atual (`HackerRank-SQL-Basic` Concluído)
+A catalogação completa do **`HackerRank-SQL-Basic`** (`ID: FD42FBE736E7`) foi concluída e sincronizada em **Modo B (Só Prova / Zero Leak)**:
+- **Repositório público:** https://github.com/DanielGodriNeto/HackerRank-SQL-Basic (`codegraph` inicializado, `17/17` testes `pytest`, benchmark `60,000` linhas até `76.8x`, playground `sql.js` WASM + Juiz Automático).
+- **Mural do perfil (`DanielGodriNeto/README.md`):** seção `## Certifications & Badges` criada com o badge verificável do `HackerRank SQL (Basic)` — pronta para receber os badges retroativos abaixo.
 
 ---
 

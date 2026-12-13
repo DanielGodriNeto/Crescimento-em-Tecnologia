@@ -26,8 +26,8 @@ Plano de estudos E1 (cursos gratuitos com certificado verificável), catálogo d
 - **Próximo passo:** concluir **HackerRank SQL (Basic / Interm. / Adv.)** → gerar carrossel PDF + publicar Post 02 → seguir para **TAU API Testing Path** (`v0.4.0`).
 
 ## 5. TODOs Fixos (Catalogação & Badges)
-- [ ] **Mural de Badges retroativo (`~/Documents/Github/DanielGodriNeto/README.md`):** gerar badges Shields.io clicáveis + `assets/badge.svg` para **todos os cursos já concluídos** (AWS Cloud Practitioner Essentials, AI Fluency: Framework & Foundations, HackerRank REST API Intermediate, HackerRank SQL Basic, etc.) e montar a seção "Certificações & Badges" no README do perfil.
-- [ ] **Catalogar `HackerRank-SQL-Basic` (`fd42fbe736e7`):** executar Modo B (Zero Leak + SQLite WASM/`sql.js` no `mapa-interativo.html` + Benchmark real 50k+ linhas com `EXPLAIN QUERY PLAN` + Suíte `lab/test_queries.py`), seguindo [anotacoes/HANDOFF-CATALOGACAO.md](../anotacoes/HANDOFF-CATALOGACAO.md).
+- [ ] **Mural de Badges retroativo (`~/Documents/Github/DanielGodriNeto/README.md`):** gerar badges Shields.io clicáveis + `assets/badge.svg` para **todos os cursos já concluídos** (AWS Cloud Practitioner Essentials, AI Fluency: Framework & Foundations, HackerRank REST API Intermediate, etc.) e completar a seção "Certifications & Badges" no README do perfil (HackerRank SQL Basic já adicionado).
+- [x] **Catalogar `HackerRank-SQL-Basic` (`fd42fbe736e7`):** concluído em Modo B (Zero Leak + SQLite WASM/`sql.js` + `17/17` pytest + Benchmark 60k linhas até `76.8x` + sincronização completa), repositório público `DanielGodriNeto/HackerRank-SQL-Basic`.
 - [ ] **Fila seguinte em `Downloads/inbox-cursos/`:**
   - `HackerRank-REST-API-Intermediate` (`3d53ee0041dd`) — Modo B (Zero Leak)
   - `TAU-Advanced-Playwright` (`5b3ae3ab`) — Modo A (com transcrições)
