@@ -70,20 +70,39 @@
     .card a.cta { display: inline-block; margin-top: auto; padding-top: 6px; color: var(--acc); font-weight: 700; font-size: 0.86rem; text-decoration: none; }
     .card.proj a.cta { color: var(--teal); }
     .card a.cta:hover { text-decoration: underline; }
+    .ok-pill { display: inline-block; font-size: 0.74rem; font-weight: 700; padding: 2px 9px; border-radius: 99px; background: var(--p2-bg); color: var(--p2-ink); white-space: nowrap; }
+    .state-box { background: #edf5f2; border: 1px solid #b9dad0; border-left: 4px solid var(--teal); padding: 14px 18px; border-radius: 6px; margin: 16px 0 24px; font-size: 0.91rem; }
+    .state-box h3 { margin: 0 0 8px; font-size: 1.02rem; color: var(--p2-ink); }
+    .state-box ul { margin: 0; padding-left: 18px; }
+    .state-box li { margin: 4px 0; }
+    details.panel-collapse { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 12px 18px; margin-bottom: 18px; }
+    details.panel-collapse summary { cursor: pointer; font-weight: 700; color: var(--acc); font-size: 0.92rem; }
+    a.ext { color: var(--acc); font-weight: 600; text-decoration: none; }
+    a.ext:hover { text-decoration: underline; }
   </style>
 </head>
 <body>
 <div class="wrap">
-  <p class="eyebrow">Catálogo Vivo · 121 Gaps Mapeados · 01/12/2026</p>
+  <p class="eyebrow">Catálogo Vivo · 121 Gaps + Plano E1 &amp; Pleno (ML/Cyber) · Atualizado em 06/12/2026</p>
   <h1>Tudo o que falta ou pode subir sua nota nas vagas</h1>
-  <p class="lead">Lista aberta e extensível com <b>121 lacunas técnicas, ferramentas e provas de portfólio</b> mineradas das <b>2562 vagas abertas</b> (598 elegíveis Brasil/remoto) e das críticas dos 33 recrutadores simulados. Sincronizada com <code>GAPS_VIVOS.md</code>: cada requisito novo encontrado em futuras vagas entra automaticamente aqui com contagem de empresas.</p>
+  <p class="lead">Lista aberta e extensível com <b>121 lacunas técnicas, ferramentas e provas de portfólio</b> mineradas das <b>2562 vagas abertas</b> (598 elegíveis Brasil/remoto) e das críticas dos 33 recrutadores simulados, agora integrada ao <b>Plano E1 (100% cursos gratuitos com certificado/badge verificável)</b> e à <b>evolução v1 (Estágio/Jr) → v2 (Pleno em ML e Cibersegurança)</b> nos mesmos 5 projetos.</p>
 
   <div class="strip">
-    <div class="stat"><b>121 itens</b><span>gaps catalogados em 10 trilhas (sem limite artificial)</span></div>
-    <div class="stat"><b>19 itens P0</b><span>maior retorno imediato em pontos e entrevistas</span></div>
-    <div class="stat"><b>15 vistos na PUC</b><span>base acadêmica confirmada nos planos de ensino</span></div>
-    <div class="stat"><b>598 / 2562</b><span>vagas elegíveis BR/remoto / total abertas medidas</span></div>
+    <div class="stat"><b>121 itens</b><span>111 abatíveis por curso/projeto · 10 de carreira/tempo</span></div>
+    <div class="stat"><b>97 / 111 (89,8%)</b><span>cobertos por 40 cursos 100% grátis com comprovante</span></div>
+    <div class="stat"><b>289h (80%)</b><span>meta ótima na Estratégia E1 (após AWS já concluído)</span></div>
+    <div class="stat"><b>5 projetos (v1→v2)</b><span>provam os certificados + 14 gaps sem curso + 6 itens 2026</span></div>
     <div class="stat"><b>7 perfis</b><span>M01–M07 em 1 página, 100% ATS, 0 termos proibidos</span></div>
+  </div>
+
+  <div class="state-box">
+    <h3>Estado Atual do Plano (Resumo Rápido)</h3>
+    <ul>
+      <li><b>Já concluído:</b> <b>AWS Cloud Essentials – Knowledge Badge Path</b> (Credly AWS · <b>7,0%</b>), <b>HackerRank REST API (Intermediate)</b> (<code>3D53EE0041DD</code> · <b>9,6%</b> acumulado) e <b>AI Fluency: Framework and Foundations</b> (<i>Claude Academy / Anthropic</i> · opcional concluído).</li>
+      <li><b>O que mudou nos cursos:</b> removemos cursos sem comprovante gratuito e plataformas encerradas (ex.: Postman Student Expert / Snyk Learn), otimizando por <b>Pontos/Hora (Estratégia E1)</b> com <b>40 cursos 100% gratuitos e ativos com certificado/badge verificável</b> — chegando a <b>80% em 289h</b> (26 cursos) e <b>100% dos gratuitos em 652h</b>.</li>
+      <li><b>O que mudou nos projetos:</b> os <a class="ext" href="projetos/01-api-saas-producao.md">5 arquivos .md em projetos/</a> agora ligam cada certificado E1 à prática, absorvem os <b>14 gaps técnicos sem certificado</b> + <b>6 exigências de 2025–2026</b> (OIDC, Trivy, Langfuse/Golden Dataset, DuckDB/Parquet, FinOps, AI-native) e trazem uma trilha <b>Evolução v2 (Pleno)</b> focada em <b>Machine Learning/MLOps</b> e <b>Cibersegurança</b> nos mesmos repositórios.</li>
+      <li><b>Próximo passo imediato:</b> fazer <b>HackerRank SQL (5h)</b> para fechar o marco de 10% e publicar o Post 02 da <b>v0.3.0 do Projeto 01</b>.</li>
+    </ul>
   </div>
 
   <h2>1. Placar Atual dos 7 Currículos (Rodada 1 → Rodada 4 com PUC-PR)</h2>
@@ -107,126 +126,164 @@
     </table>
   </div>
 
-  <h2>2. Plano Enxuto: 7 Cursos Gratuitos (Cobertura Máxima de P0 + P1)</h2>
-  <p class="sub">Ordenados pelo que mais sobe sua nota nas vagas. Cada curso foi escolhido por resolver <b>5 a 10 gaps de uma vez</b> (todos 100% gratuitos, sem paywall para estudar). Gaps P2/P3 ficam como trilha opcional no catálogo completo abaixo.</p>
-  <div class="grid-cards">
-    <article class="card">
-      <div class="card-head"><h3>1. AWS Cloud Practitioner Essentials</h3><span class="badge b-p0">Prioridade #1 · 7 gaps</span></div>
-      <p class="mute">AWS Skill Builder (Oficial, gratuito)</p>
-      <p>Resolve o requisito #1 de infra e #2 de dados/backend, além de cobrir conceitos de containers, serverless, HTTPS e backup/DR.</p>
-      <div class="tag-list">
-        <span class="tag p0">P0 AWS S3/EC2/IAM</span><span class="tag p0">P0 Docker Cloud</span><span class="tag">P1 Serverless/Lambda</span><span class="tag">P1 K8s/EKS</span><span class="tag">P1 HTTPS/LB</span><span class="tag">P1 Backup/DR</span><span class="tag">P1 Cert. Cloud</span>
-      </div>
-      <a class="cta" href="https://explore.skillbuilder.aws/learn/course/external/view/elearning/134/aws-cloud-practitioner-essentials" target="_blank" rel="noopener">Acessar AWS Skill Builder →</a>
-    </article>
+  <h2>2. Plano Otimizado E1: Cursos 100% Gratuitos com Comprovante Verificável</h2>
+  <p class="sub">Substituímos cursos sem certificado ou encerrados por <b>40 cursos/provas 100% gratuitos e ativos (verificados em Dez/2026) com certificado ou badge verificável</b> (Credly, Accredible, Microsoft Labs, Google Profile ou URL pública), ordenados pela estratégia <b>E1 (Pontos/Hora)</b>. Partindo do <b>AWS Cloud Essentials já concluído (7,0% · 0h)</b>, eles cobrem <b>97 de 111 gaps abatíveis (89,8% do universo técnico — 12/13 P0 e 44/46 P1)</b>.</p>
 
-    <article class="card">
-      <div class="card-head"><h3>2. Full Stack Open (Univ. of Helsinki)</h3><span class="badge b-p0">Prioridade #2 · 10 gaps</span></div>
-      <p class="mute">Universidade de Helsinque (Gratuito, com certificado)</p>
-      <p>Um único curso que cobre TypeScript strict, Node.js backend, autenticação JWT, Playwright E2E, testes de API, CI/CD e Docker Compose.</p>
-      <div class="tag-list">
-        <span class="tag p0">P0 TypeScript Strict</span><span class="tag p0">P0 Playwright E2E</span><span class="tag p0">P0 JWT Auth</span><span class="tag p0">P0 Testes de API</span><span class="tag p0">P0 Docker Compose</span><span class="tag">P1 Node.js</span><span class="tag">P1 GitHub Actions</span><span class="tag">P1 NoSQL</span><span class="tag">P1 Design APIs</span><span class="tag">P1 SSR/Next</span>
-      </div>
-      <a class="cta" href="https://fullstackopen.com/en/" target="_blank" rel="noopener">Acessar Full Stack Open →</a>
-    </article>
-
-    <article class="card">
-      <div class="card-head"><h3>3. Data Engineering Zoomcamp</h3><span class="badge b-p0">Prioridade #3 · 9 gaps</span></div>
-      <p class="mute">DataTalks.Club (Gratuito no GitHub + YouTube)</p>
-      <p>Cobre toda a trilha de Dados/ML: PostgreSQL 16, SQL analítico, ETL em Python, dbt/Prefect, PySpark, GCP Cloud Run/Storage e BI.</p>
-      <div class="tag-list">
-        <span class="tag p0">P0 PostgreSQL 16</span><span class="tag p0">P0 SQL Analítico</span><span class="tag p0">P0 Pandas/Polars</span><span class="tag p0">P0 Docker Compose</span><span class="tag">P1 Prefect/dbt</span><span class="tag">P1 PySpark</span><span class="tag">P1 GCP</span><span class="tag">P1 BI</span><span class="tag">P1 Data Quality</span>
-      </div>
-      <a class="cta" href="https://github.com/DataTalksClub/data-engineering-zoomcamp" target="_blank" rel="noopener">Acessar Data Engineering Zoomcamp →</a>
-    </article>
-
-    <article class="card">
-      <div class="card-head"><h3>4. DeepLearning.AI Short Courses + Hugging Face LLM</h3><span class="badge b-p0">Prioridade #4 · 9 gaps</span></div>
-      <p class="mute">DeepLearning.AI &amp; Hugging Face (Gratuitos)</p>
-      <p>Pack enxuto focado em RAG, Evals de LLM, MCP/Agentes, Tool Calling, Prompt Injection/Guardrails e PyTorch/Transformers.</p>
-      <div class="tag-list">
-        <span class="tag p0">P0 RAG + Vector DB</span><span class="tag p0">P0 Eval &amp; Rubricas</span><span class="tag">P1 Promptfoo/Ragas</span><span class="tag">P1 MCP &amp; Agentes</span><span class="tag">P1 Tool Calling</span><span class="tag">P1 LLM Safety</span><span class="tag">P1 PyTorch/HF</span><span class="tag">P1 Cohen's Kappa</span>
-      </div>
-      <a class="cta" href="https://www.deeplearning.ai/short-courses/" target="_blank" rel="noopener">DeepLearning.AI Short Courses →</a> &nbsp;·&nbsp;
-      <a class="cta" href="https://huggingface.co/learn/llm-course" target="_blank" rel="noopener">Hugging Face LLM →</a>
-    </article>
-
-    <article class="card">
-      <div class="card-head"><h3>5. NeetCode 75 + System Design Primer</h3><span class="badge b-p0">Prioridade #5 · 5 gaps</span></div>
-      <p class="mute">NeetCode.io &amp; GitHub (Gratuitos)</p>
-      <p>Prepara diretamente para entrevistas técnicas em inglês (USD/Big Tech): algoritmos, cache/Redis, filas, load balancer e escalabilidade.</p>
-      <div class="tag-list">
-        <span class="tag p0">P0 DSA / NeetCode 75</span><span class="tag p0">P0 Entrevista EN</span><span class="tag">P1 System Design</span><span class="tag">P1 Redis Cache</span><span class="tag">P1 Filas/Mensageria</span>
-      </div>
-      <a class="cta" href="https://neetcode.io/practice" target="_blank" rel="noopener">NeetCode 75 →</a> &nbsp;·&nbsp;
-      <a class="cta" href="https://github.com/donnemartin/system-design-primer" target="_blank" rel="noopener">System Design Primer →</a>
-    </article>
-
-    <article class="card">
-      <div class="card-head"><h3>6. Linux Foundation (LFS101 + LFS158) + PortSwigger</h3><span class="badge b-p1">Prioridade #6 · 9 gaps</span></div>
-      <p class="mute">Linux Foundation &amp; PortSwigger Web Security Academy (Gratuitos)</p>
-      <p>Fecha toda a base prática de Kubernetes, systemd, hardening Linux, Bash robusto, redes/Wireshark, Nginx e OWASP Top 10.</p>
-      <div class="tag-list">
-        <span class="tag">P1 Kubernetes</span><span class="tag">P1 systemd</span><span class="tag">P1 Hardening Linux</span><span class="tag">P1 Shell Scripting</span><span class="tag">P1 Redes/Wireshark</span><span class="tag">P1 OWASP Top 10</span><span class="tag">P1 Nginx/HTTPS</span>
-      </div>
-      <a class="cta" href="https://training.linuxfoundation.org/training/introduction-to-kubernetes/" target="_blank" rel="noopener">Linux Foundation K8s →</a> &nbsp;·&nbsp;
-      <a class="cta" href="https://portswigger.net/web-security" target="_blank" rel="noopener">PortSwigger Academy →</a>
-    </article>
-
-    <article class="card">
-      <div class="card-head"><h3>7. Microsoft Learn (AZ-900 + Entra ID) + Google IT Support</h3><span class="badge b-p1">Prioridade #7 · 5 gaps</span></div>
-      <p class="mute">Microsoft Learn (Gratuito) &amp; Coursera (opção Audit gratuita)</p>
-      <p>Focado em vagas de Suporte N1/N2 e corporativas BR: Azure, Active Directory/Entra ID, Helpdesk/ITIL/SLA e troubleshooting Windows/PowerShell.</p>
-      <div class="tag-list">
-        <span class="tag">P1 Azure AZ-900</span><span class="tag">P1 Active Directory/Entra ID</span><span class="tag">P1 Helpdesk/ITIL/SLA</span><span class="tag">P1 Windows/PowerShell</span><span class="tag">P1 Cert. Suporte</span>
-      </div>
-      <a class="cta" href="https://learn.microsoft.com/en-us/training/paths/microsoft-azure-fundamentals-describe-cloud-concepts/" target="_blank" rel="noopener">Microsoft Learn AZ-900 →</a> &nbsp;·&nbsp;
-      <a class="cta" href="https://www.coursera.org/professional-certificates/google-it-support" target="_blank" rel="noopener">Google IT Support (Audit) →</a>
-    </article>
+  <div class="panel">
+    <table>
+      <thead>
+        <tr>
+          <th>Marco E1 (sobre os gratuitos)</th><th class="num">10%</th><th class="num">20%</th><th class="num">30%</th><th class="num">40%</th><th class="num">50%</th><th class="num">60%</th><th class="num">70%</th><th class="num">80% ⭐</th><th class="num">90%</th><th class="num">100%</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>Horas adicionais</b> (após AWS = 0h)</td>
+          <td class="num"><b>7h</b></td><td class="num"><b>23h</b></td><td class="num"><b>35h</b></td><td class="num"><b>62h</b></td><td class="num"><b>98h</b></td><td class="num"><b>148h</b></td><td class="num"><b>209h</b></td><td class="num delta"><b>289h</b></td><td class="num">418h</td><td class="num">652h</td>
+        </tr>
+        <tr>
+          <td><b>Cursos concluídos</b> (além do AWS)</td>
+          <td class="num">2</td><td class="num">4</td><td class="num">5</td><td class="num">9</td><td class="num">12</td><td class="num">17</td><td class="num">21</td><td class="num delta">26</td><td class="num">34</td><td class="num">40</td>
+        </tr>
+      </tbody>
+    </table>
   </div>
 
-  <h2>3. 5 Projetos Consolidados (Menor Número Possível para Provar Tudo)</h2>
-  <p class="sub">Em vez de criar 25 repositórios pequenos, estes <b>5 projetos integrados</b> cobrem quase todos os 68 gaps P0 + P1. Cada card abre a especificação curta (<code>.md</code>) com base, stack e metodologia.</p>
+  <div class="panel">
+    <table>
+      <thead>
+        <tr>
+          <th class="num">#</th><th>Marco</th><th>Curso / Plataforma (Link direto)</th><th class="num">Horas</th><th class="num">Acum.</th><th>Comprovante Verificável</th><th>Skills Inéditas Abatidas</th><th class="num">Acum. %</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td class="num">0</td><td><span class="ok-pill">JA FEITO</span></td><td><a class="ext" href="https://explore.skillbuilder.aws/learn/lp/82/cloud-essentials-knowledge-badge-readiness-path" target="_blank" rel="noopener"><b>AWS Cloud Essentials – Knowledge Badge Path</b></a></td><td class="num">0h</td><td class="num">0h</td><td>Badge Credly oficial AWS</td><td>#1 AWS, #55 Serverless, #56 Nginx/HTTPS, #69 Cert. Cloud, #71 Backup/DR, #87 VPC</td><td class="num delta">7,0%</td></tr>
+        <tr><td class="num">1</td><td><span class="ok-pill">JA FEITO</span></td><td><a class="ext" href="https://www.hackerrank.com/skills-verification/rest_api_intermediate" target="_blank" rel="noopener"><b>HackerRank REST API (Intermediate)</b></a></td><td class="num">2h</td><td class="num">2h</td><td>URL verificável HackerRank</td><td>#13 Testes de Contrato/API, #70 Design de APIs</td><td class="num delta">9,6%</td></tr>
+        <tr><td class="num">—</td><td><span class="ok-pill">OPCIONAL · FEITO</span></td><td><a class="ext" href="https://github.com/DanielGodriNeto/AI-Fluency-Framework-Foundations" target="_blank" rel="noopener"><b>AI Fluency: Framework and Foundations (Claude Academy / Anthropic)</b></a></td><td class="num">0h</td><td class="num">—</td><td>Badge Claude Academy + Vault</td><td>Bônus IA / 4D Framework / Prompting</td><td class="num delta">—</td></tr>
+        <tr><td class="num">2</td><td><span class="badge b-p0">10%</span></td><td><a class="ext" href="https://www.hackerrank.com/skills-verification/sql_basic" target="_blank" rel="noopener"><b>HackerRank SQL (Basic / Interm. / Adv.)</b></a></td><td class="num">5h</td><td class="num">7h</td><td>URL verificável HackerRank</td><td>#4 PostgreSQL/SQL, #18 SQL Analítico</td><td class="num delta">13,5%</td></tr>
+        <tr><td class="num">3</td><td>—</td><td><a class="ext" href="https://www.databricks.com/learn/training/login" target="_blank" rel="noopener"><b>Databricks Fundamentals + GenAI Accreditations</b></a></td><td class="num">6h</td><td class="num">13h</td><td>Badges Accredible</td><td>#10 RAG, #22 Databricks/Spark, #67 DW, #68 MLOps</td><td class="num delta">18,1%</td></tr>
+        <tr><td class="num">4</td><td><span class="badge b-p0">20%</span></td><td><a class="ext" href="https://testautomationu.applitools.com/" target="_blank" rel="noopener"><b>TAU Playwright Path (Intro + Advanced)</b></a></td><td class="num">10h</td><td class="num">23h</td><td>Certificado oficial TAU</td><td>#3 Playwright E2E, #6 TypeScript, #44 GH Actions, #61 Mocks, #106 Visual Reg.</td><td class="num delta">24,6%</td></tr>
+        <tr><td class="num">5</td><td><span class="badge b-p0">30%</span></td><td><a class="ext" href="https://learn.microsoft.com/en-us/credentials/applied-skills/" target="_blank" rel="noopener"><b>Microsoft Applied Skills (Azure Admin/AD + AKS)</b></a></td><td class="num">12h</td><td class="num">35h</td><td>Labs oficiais Microsoft</td><td>#15 Kubernetes, #16 AD/Entra, #27 Azure, #30 Win/PowerShell, #98 MDM</td><td class="num delta">30,4%</td></tr>
+        <tr><td class="num">6</td><td>—</td><td><a class="ext" href="https://www.mygreatlearning.com/" target="_blank" rel="noopener"><b>Scalable System Design + Architecture</b> (GL / SkillUp)</a></td><td class="num">5h</td><td class="num">40h</td><td>Certificados gratuitos</td><td>#26 System Design, #79 Sistemas Distribuídos</td><td class="num delta">32,7%</td></tr>
+        <tr><td class="num">7</td><td>—</td><td><a class="ext" href="https://www.hackerrank.com/skills-verification" target="_blank" rel="noopener"><b>HackerRank Problem Solving + Python</b></a></td><td class="num">6h</td><td class="num">46h</td><td>URL verificável HackerRank</td><td>#5 DSA/NeetCode, #72 Python estrito</td><td class="num delta">35,4%</td></tr>
+        <tr><td class="num">8</td><td>—</td><td><a class="ext" href="https://testautomationu.applitools.com/" target="_blank" rel="noopener"><b>TAU API Testing Path (Web APIs / Auth)</b></a></td><td class="num">4h</td><td class="num">50h</td><td>Certificados oficiais TAU</td><td>#12 Autenticação JWT &amp; OAuth2</td><td class="num delta">37,1%</td></tr>
+        <tr><td class="num">9</td><td><span class="badge b-p0">40%</span></td><td><a class="ext" href="https://huggingface.co/learn/mcp-course" target="_blank" rel="noopener"><b>Hugging Face + Anthropic MCP Course</b></a></td><td class="num">12h</td><td class="num">62h</td><td>Certificado oficial HF</td><td>#7 FastAPI/Pydantic, #42 MCP, #47 Python Async, #60 Tool Calling</td><td class="num delta">42,2%</td></tr>
+        <tr><td class="num">10</td><td>—</td><td><a class="ext" href="https://courses.getdbt.com/" target="_blank" rel="noopener"><b>dbt Fundamentals (dbt Learn)</b></a></td><td class="num">8h</td><td class="num">70h</td><td>Badge Credential.net/Accredible</td><td>#31 Orquestração/dbt, #63 Migrations, #78 Star Schema</td><td class="num delta">45,2%</td></tr>
+        <tr><td class="num">11</td><td>—</td><td><a class="ext" href="https://www.hackerrank.com/skills-verification" target="_blank" rel="noopener"><b>HackerRank Java + Go</b></a></td><td class="num">10h</td><td class="num">80h</td><td>URL verificável HackerRank</td><td>#20 Java, #29 Go</td><td class="num delta">48,0%</td></tr>
+        <tr><td class="num">12</td><td><span class="badge b-p1">50%</span></td><td><a class="ext" href="https://skillsbuild.org/" target="_blank" rel="noopener"><b>IBM SkillsBuild (Data + Agile + Cybersecurity)</b></a></td><td class="num">18h</td><td class="num">98h</td><td>Badges Credly IBM</td><td>#21 Helpdesk/SLA, #34 BI, #76 Compliance, #96 Ágil</td><td class="num delta">52,3%</td></tr>
+        <tr><td class="num">13</td><td>—</td><td><a class="ext" href="https://www.hackerrank.com/skills-verification" target="_blank" rel="noopener"><b>HackerRank Angular (Basic / Interm.)</b></a></td><td class="num">4h</td><td class="num">102h</td><td>URL verificável HackerRank</td><td>#65 Angular</td><td class="num delta">53,2%</td></tr>
+        <tr><td class="num">14</td><td>—</td><td><a class="ext" href="https://university.redis.io/" target="_blank" rel="noopener"><b>Redis University: Get Started with Redis + Python</b></a></td><td class="num">10h</td><td class="num">112h</td><td>Certificado Redis (≥80%)</td><td>#59 Redis, #62 NoSQL</td><td class="num delta">55,2%</td></tr>
+        <tr><td class="num">15</td><td>—</td><td><a class="ext" href="https://www.simplilearn.com/skillup-free-online-courses" target="_blank" rel="noopener"><b>Terraform Free Course (Simplilearn SkillUp)</b></a></td><td class="num">4h</td><td class="num">116h</td><td>Certificado SkillUp</td><td>#50 Terraform / IaC</td><td class="num delta">56,0%</td></tr>
+        <tr><td class="num">16</td><td>—</td><td><a class="ext" href="https://www.kaggle.com/learn" target="_blank" rel="noopener"><b>Kaggle Learn (Pandas + Adv. SQL + ML + CV)</b></a></td><td class="num">16h</td><td class="num">132h</td><td>Certificados Kaggle</td><td>#19 Pandas ETL, #90 XGBoost/LightGBM, #99 Visão Comp.</td><td class="num delta">59,0%</td></tr>
+        <tr><td class="num">17</td><td><span class="badge b-p1">60%</span></td><td><a class="ext" href="https://www.simplilearn.com/skillup-free-online-courses" target="_blank" rel="noopener"><b>Simplilearn SkillUp (Django + Ansible + Excel)</b></a></td><td class="num">16h</td><td class="num">148h</td><td>Certificados SkillUp</td><td>#35 Django, #86 Ansible, #94 Excel Avançado</td><td class="num delta">61,7%</td></tr>
+        <tr><td class="num">18</td><td>—</td><td><a class="ext" href="https://training.linuxfoundation.org/training/introduction-to-linux/" target="_blank" rel="noopener"><b>Linux Foundation LFS101 (Intro to Linux)</b></a></td><td class="num">25h</td><td class="num">173h</td><td>Badge Credly Linux Foundation</td><td>#32 Redes Práticas, #48 systemd, #73 Hardening, #74 Shell</td><td class="num delta">65,7%</td></tr>
+        <tr><td class="num">19</td><td>—</td><td><a class="ext" href="https://training.linuxfoundation.org/" target="_blank" rel="noopener"><b>Linux Foundation LFS148 (OTel + GitOps)</b></a></td><td class="num">18h</td><td class="num">191h</td><td>Badges Credly CNCF/LF</td><td>#33 Monitoramento, #80 GitLab/ArgoCD, #91 OpenTelemetry</td><td class="num delta">68,3%</td></tr>
+        <tr><td class="num">20</td><td>—</td><td><a class="ext" href="https://testautomationu.applitools.com/" target="_blank" rel="noopener"><b>TAU Cypress + Web API + BDD Paths</b></a></td><td class="num">12h</td><td class="num">203h</td><td>Certificados oficiais TAU</td><td>#49 Cypress, #100 BDD/Gherkin</td><td class="num delta">70,0%</td></tr>
+        <tr><td class="num">21</td><td><span class="badge b-p1">70%</span></td><td><a class="ext" href="https://training.linuxfoundation.org/" target="_blank" rel="noopener"><b>Linux Foundation LFEL1002 (Getting Started with Rust)</b></a></td><td class="num">6h</td><td class="num">209h</td><td>Badge Credly Linux Foundation</td><td>#66 Rust básico</td><td class="num delta">70,8%</td></tr>
+        <tr><td class="num">22</td><td>—</td><td><a class="ext" href="https://www.cloudskillsboost.google/" target="_blank" rel="noopener"><b>Google Cloud Skills Boost (Cloud Run + BigQuery)</b></a></td><td class="num">14h</td><td class="num">223h</td><td>Skill Badges Credly Google</td><td>#28 GCP Cloud Run, #89 Cloud AI</td><td class="num delta">72,7%</td></tr>
+        <tr><td class="num">23</td><td>—</td><td><a class="ext" href="https://training.linuxfoundation.org/training/introduction-to-kubernetes/" target="_blank" rel="noopener"><b>Linux Foundation LFS158 (Kubernetes)</b></a></td><td class="num">20h</td><td class="num">243h</td><td>Badge Credly Linux Foundation</td><td>#11 Docker Compose/Containers, #113 Healthchecks</td><td class="num delta">75,0%</td></tr>
+        <tr><td class="num">24</td><td>—</td><td><a class="ext" href="https://huggingface.co/learn/agents-course" target="_blank" rel="noopener"><b>Hugging Face AI Agents Course</b></a></td><td class="num">20h</td><td class="num">263h</td><td>Certificado oficial HF</td><td>#38 Eval AI, #43 Segurança LLMs</td><td class="num delta">77,3%</td></tr>
+        <tr><td class="num">25</td><td>—</td><td><a class="ext" href="https://training.linuxfoundation.org/" target="_blank" rel="noopener"><b>Linux Foundation LFD121: Developing Secure Software</b> (OpenSSF)</a></td><td class="num">16h</td><td class="num">279h</td><td>Badge Credly + Certificado</td><td>#45 OWASP Top 10, #84 Qualidade/Segurança Estática</td><td class="num delta">79,2%</td></tr>
+        <tr><td class="num">26</td><td><span class="badge b-p2">80% ⭐</span></td><td><a class="ext" href="https://testautomationu.applitools.com/" target="_blank" rel="noopener"><b>TAU Performance/Load + Mobile Testing Paths</b></a></td><td class="num">10h</td><td class="num">289h</td><td>Certificados oficiais TAU</td><td>#88 Testes de Carga, #105 Testes Mobile</td><td class="num delta">80,3%</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <details class="panel-collapse">
+    <summary>Ver Cursos 27 a 40 da E1 (80,3% → 100% dos gratuitos · +363h para os últimos 20%)</summary>
+    <div style="overflow-x:auto; margin-top:12px;">
+      <table>
+        <thead>
+          <tr><th class="num">#</th><th>Marco</th><th>Curso / Plataforma</th><th class="num">Horas</th><th class="num">Acum.</th><th>Comprovante</th><th>Skills Inéditas</th><th class="num">Acum. %</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="num">27</td><td>—</td><td><a class="ext" href="https://learn.microsoft.com/en-us/credentials/applied-skills/" target="_blank" rel="noopener">Microsoft Applied Skills (Entra ID)</a></td><td class="num">6h</td><td class="num">295h</td><td>Lab Microsoft</td><td>#85 IAM/SSO</td><td class="num">80,9%</td></tr>
+          <tr><td class="num">28</td><td>—</td><td><a class="ext" href="https://isovalent.com/labs/" target="_blank" rel="noopener">Isovalent / CNCF eBPF Labs</a></td><td class="num">4h</td><td class="num">299h</td><td>Badge Credly</td><td>#121 eBPF / Baixo Nível</td><td class="num">81,4%</td></tr>
+          <tr><td class="num">29</td><td>—</td><td><a class="ext" href="https://learn.microsoft.com/en-us/credentials/applied-skills/" target="_blank" rel="noopener">Microsoft Applied Skills (Azure SQL / SQL Server)</a></td><td class="num">8h</td><td class="num">307h</td><td>Lab Microsoft</td><td>#77 Oracle / SQL Server</td><td class="num">82,2%</td></tr>
+          <tr><td class="num">30</td><td>—</td><td><a class="ext" href="https://developer.android.com/courses/android-basics-compose/course" target="_blank" rel="noopener">Google Developers: Android Basics + Kotlin</a></td><td class="num">15h</td><td class="num">322h</td><td>Badges Google Dev</td><td>#116 Mobile, #120 Kotlin</td><td class="num">83,4%</td></tr>
+          <tr><td class="num">31</td><td>—</td><td><a class="ext" href="https://www.freecodecamp.org/learn/quality-assurance/" target="_blank" rel="noopener">freeCodeCamp QA + Back End APIs</a></td><td class="num">50h</td><td class="num">372h</td><td>URLs fCC</td><td>#25 Node.js, #37 Plano QA, #57 ORM, #115 WebSockets</td><td class="num">87,4%</td></tr>
+          <tr><td class="num">32</td><td>—</td><td><a class="ext" href="https://explore.skillbuilder.aws/" target="_blank" rel="noopener">AWS Serverless Learning Plan + Badge</a></td><td class="num">16h</td><td class="num">388h</td><td>Badge Credly AWS</td><td>#36 Filas e Mensageria</td><td class="num">88,5%</td></tr>
+          <tr><td class="num">33</td><td>—</td><td><a class="ext" href="https://www.netacad.com/" target="_blank" rel="noopener">Cisco NetAcad: C++ Essentials 1 &amp; 2</a></td><td class="num">20h</td><td class="num">408h</td><td>Badges Credly</td><td>#39 C++ Moderno, #83 GDB/Valgrind</td><td class="num">89,9%</td></tr>
+          <tr><td class="num">34</td><td><span class="badge b-p2">90%</span></td><td><a class="ext" href="https://cognitiveclass.ai/" target="_blank" rel="noopener">IBM Cognitive Class: R 101 + SQL</a></td><td class="num">10h</td><td class="num">418h</td><td>Cert. + Credly</td><td>#103 Linguagem R</td><td class="num">90,5%</td></tr>
+          <tr><td class="num">35</td><td>—</td><td><a class="ext" href="https://huggingface.co/learn/llm-course" target="_blank" rel="noopener">Hugging Face LLM Course</a></td><td class="num">25h</td><td class="num">443h</td><td>Certificado HF</td><td>#23 PyTorch / HF completo</td><td class="num">91,8%</td></tr>
+          <tr><td class="num">36</td><td>—</td><td><a class="ext" href="https://learning.sap.com/" target="_blank" rel="noopener">SAP Learning Journey / Salesforce Trailhead</a></td><td class="num">14h</td><td class="num">457h</td><td>Credly / Trailblazer</td><td>#117 ERP / CRM</td><td class="num">92,5%</td></tr>
+          <tr><td class="num">37</td><td>—</td><td><a class="ext" href="https://fullstackopen.com/en/" target="_blank" rel="noopener">Full Stack Open (Univ. of Helsinki)</a></td><td class="num">80h</td><td class="num">537h</td><td>URL MOOC.fi</td><td>#46 Next.js, #107 GraphQL, #108 TanStack, #110 CORS/CSRF, #114 Vite</td><td class="num">95,8%</td></tr>
+          <tr><td class="num">38</td><td>—</td><td><a class="ext" href="https://www.freecodecamp.org/learn/" target="_blank" rel="noopener">freeCodeCamp Web Design + Front End Libraries</a></td><td class="num">45h</td><td class="num">582h</td><td>URLs fCC</td><td>#104 CSS/a11y, #109 Forms, #111 Design Systems</td><td class="num">97,6%</td></tr>
+          <tr><td class="num">39</td><td>—</td><td><a class="ext" href="https://www.freecodecamp.org/learn/foundational-c-sharp-with-microsoft/" target="_blank" rel="noopener">Foundational C# with Microsoft (fCC + MS)</a></td><td class="num">35h</td><td class="num">617h</td><td>Cert. MS + fCC</td><td>#24 C# / .NET</td><td class="num">99,1%</td></tr>
+          <tr><td class="num">40</td><td><span class="badge b-p3">100%</span></td><td><a class="ext" href="https://www.freecodecamp.org/learn/data-analysis-with-python/" target="_blank" rel="noopener">freeCodeCamp Data Analysis with Python</a></td><td class="num">35h</td><td class="num">652h</td><td>URL fCC</td><td>#64 Estatística Inferencial</td><td class="num">100,0%</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </details>
+
+  <h3>2B. Faixa Pleno (Upgrade Após os 80% — Foco ML/MLOps &amp; Cibersegurança)</h3>
+  <p class="sub">Cursos/credenciais gratuitos verificáveis de nível intermediário para fazer <b>depois</b> de bater os 80% da E1, junto com os upgrades <b>Evolução v2</b> nos mesmos 5 projetos.</p>
+  <div class="panel">
+    <table>
+      <thead>
+        <tr><th>Trilha Pleno</th><th>Curso / Credencial (100% Grátis)</th><th class="num">Horas est.</th><th>Comprovante Verificável</th><th>Onde aplica na prática (v2)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><span class="badge b-p0">Cibersegurança</span></td><td><a class="ext" href="https://training.linuxfoundation.org/" target="_blank" rel="noopener"><b>Linux Foundation LFD121: Developing Secure Software</b> (OpenSSF)</a></td><td class="num">16h</td><td>Badge Credly + Certificado</td><td>Projetos 01 &amp; 02 (STRIDE, SBOM, SAST/DAST)</td></tr>
+        <tr><td><span class="badge b-p0">Cibersegurança</span></td><td><a class="ext" href="https://explore.skillbuilder.aws/" target="_blank" rel="noopener"><b>AWS Security Champion</b> + <b>AWS Knowledge: Amazon EKS</b></a></td><td class="num">26h</td><td>2 Badges Credly oficiais AWS</td><td>Projeto 05 (CloudSec, IAM/KMS, K8s gerenciado)</td></tr>
+        <tr><td><span class="badge b-p0">Cibersegurança</span></td><td><a class="ext" href="https://learn.microsoft.com/en-us/credentials/applied-skills/" target="_blank" rel="noopener"><b>Microsoft Applied Skills: Secure Azure / Sentinel / Defender</b></a></td><td class="num">8h</td><td>Lab prático oficial Microsoft</td><td>Projeto 05 (detecção de ameaças &amp; CloudSec)</td></tr>
+        <tr><td><span class="badge b-p0">Cibersegurança</span></td><td><a class="ext" href="https://www.netacad.com/" target="_blank" rel="noopener"><b>Cisco NetAcad: Network Defense + Ethical Hacker + Cyber Threat Mgmt</b></a></td><td class="num">60h</td><td>3 Badges Credly oficiais</td><td>Projeto 05 (SIEM/Blue Team, pentest ético, IR)</td></tr>
+        <tr><td><span class="badge b-p2">Machine Learning</span></td><td><a class="ext" href="https://huggingface.co/learn" target="_blank" rel="noopener"><b>Hugging Face smol-course: Fine-Tuning Language Models</b></a></td><td class="num">15h</td><td>Certificado oficial HF</td><td>Projeto 03 (SFT, DPO alignment, eval pós-treino)</td></tr>
+        <tr><td><span class="badge b-p2">Machine Learning</span></td><td><a class="ext" href="https://www.kaggle.com/learn" target="_blank" rel="noopener"><b>Kaggle Learn: Feature Engineering + Time Series + ML Explainability (SHAP)</b></a></td><td class="num">14h</td><td>3 Certificados oficiais Kaggle</td><td>Projeto 04 (features, séries temporais, SHAP)</td></tr>
+        <tr><td><span class="badge b-p2">Machine Learning</span></td><td><a class="ext" href="https://learn.microsoft.com/en-us/credentials/applied-skills/" target="_blank" rel="noopener"><b>Microsoft Applied Skills: Azure Machine Learning (DP-3007)</b></a></td><td class="num">8h</td><td>Lab prático oficial Microsoft</td><td>Projeto 04 (MLOps, registro e deploy de modelos)</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>3. 5 Projetos Consolidados (v1 Estágio/Jr → v2 Pleno no Mesmo Repo)</h2>
+  <p class="sub">Estratégia em duas camadas nos <b>mesmos 5 repositórios</b> (sem jogar código fora): primeiro você entrega a <b>v1</b> para provar os certificados da E1 + os <b>14 gaps técnicos sem certificado</b> + <b>6 itens de mercado 2025–2026</b> (OIDC, Trivy, Langfuse, DuckDB/Parquet, FinOps); depois aplica a <b>Evolução v2 (Pleno)</b> focada em produção, <b>Machine Learning</b> e <b>Cibersegurança</b>. Cada card abre o <code>.md</code> atualizado.</p>
   <div class="grid-cards">
     <article class="card proj">
-      <div class="card-head"><h3>Projeto 01 · API SaaS Multi-Container em Produção</h3><span class="badge b-p0">19 gaps (7 P0 + 12 P1)</span></div>
-      <p><b>Base:</b> API REST assíncrona de tarefas/webhooks com auth, filas, cache, observabilidade e deploy em nuvem.</p>
-      <p><b>Stack:</b> FastAPI, Pydantic v2, mypy, PostgreSQL 16, SQLAlchemy 2.0, Alembic, Redis, RQ/Celery, JWT/OAuth2, structlog, Prometheus+Grafana, Nginx, Docker Compose, GitHub Actions, AWS EC2/S3.</p>
-      <a class="cta" href="projetos/01-api-saas-producao.md">Abrir especificação (01-api-saas-producao.md) →</a>
+      <div class="card-head"><h3>Projeto 01 · API SaaS Multi-Container em Produção</h3><span class="badge b-p0">19 P0/P1 + 5 P2/2026</span></div>
+      <p><b>v1 (Jr):</b> FastAPI, Pydantic v2, PostgreSQL 16 + Alembic, JWT/OAuth2, Redis + RQ/Celery, Stripe HMAC, <code>structlog</code>, Prometheus+Grafana, <code>Sentry</code>, <code>cProfile</code>, <code>pytest-cov</code> (>=80%), <b>OIDC no CI + Trivy scan</b>.</p>
+      <p><b>v2 (Pleno · AppSec):</b> Idempotência + DLQ, Circuit Breaker, <i>zero-downtime migrations</i> (Expand-and-Contract), SLIs/SLOs, ADRs, <b>Threat Modeling (STRIDE), SBOM, SAST/DAST</b>.</p>
+      <p class="mute"><b>Cursos E1:</b> AWS Essentials (feito), HackerRank REST API (feito), HackerRank SQL/DSA/Python, TAU API, Redis, AWS Serverless, LFS148, System Design, LFD121.</p>
+      <a class="cta" href="projetos/01-api-saas-producao.md">Abrir especificação completa (01-api-saas-producao.md) →</a>
     </article>
 
     <article class="card proj">
-      <div class="card-head"><h3>Projeto 02 · Dashboard TypeScript Strict + Suíte QA E2E</h3><span class="badge b-p0">10 gaps (5 P0 + 5 P1)</span></div>
-      <p><b>Base:</b> Frontend consumindo o Projeto 01 + automação E2E, testes de contrato e plano de QA público.</p>
-      <p><b>Stack:</b> TypeScript (strict, zero <code>any</code>), Next.js (App Router/SSR), Node.js/Fastify BFF, Playwright E2E, Cypress (1 spec), Postman/Newman no CI, Plano de Testes + Bug Report template.</p>
-      <a class="cta" href="projetos/02-dashboard-ts-qa-e2e.md">Abrir especificação (02-dashboard-ts-qa-e2e.md) →</a>
+      <div class="card-head"><h3>Projeto 02 · Dashboard TypeScript Strict + Suíte QA E2E</h3><span class="badge b-p0">10 P0/P1 + 10 P2</span></div>
+      <p><b>v1 (Jr):</b> Next.js + TypeScript (<code>strict</code>, zero <code>any</code>), Tailwind + <b>a11y (<code>axe-core</code>)</b>, TanStack Query, Zod, cookies <code>HttpOnly</code>/CSRF, SSE/WebSockets, Playwright + Cypress + BDD/Gherkin, teste de carga <b>k6</b>, Sentry e deploy na <b>Vercel</b>.</p>
+      <p><b>v2 (Pleno · Web Sec):</b> Feature Flags, Contract Gate no PR, <b>Security Headers</b> estritos (<code>CSP</code>/<code>HSTS</code>) validados no Playwright.</p>
+      <p class="mute"><b>Cursos E1:</b> TAU (Playwright, Cypress/API/BDD, Load/Mobile), Full Stack Open, freeCodeCamp QA/Backend/Web, HackerRank Angular.</p>
+      <a class="cta" href="projetos/02-dashboard-ts-qa-e2e.md">Abrir especificação completa (02-dashboard-ts-qa-e2e.md) →</a>
     </article>
 
     <article class="card proj">
-      <div class="card-head"><h3>Projeto 03 · Plataforma RAG, Eval de LLMs &amp; Servidor MCP</h3><span class="badge b-p0">10 gaps (3 P0 + 7 P1)</span></div>
-      <p><b>Base:</b> Pipeline RAG + servidor MCP + 3 estudos de caso públicos em inglês (rubricas, safety, Kappa) + fine-tuning leve.</p>
-      <p><b>Stack:</b> Python, pgvector/Chroma, MCP SDK, Structured Outputs, Promptfoo + Ragas/DeepEval no CI, testes de Prompt Injection, PyTorch + Hugging Face (LoRA/BERT).</p>
-      <a class="cta" href="projetos/03-rag-eval-mcp-studio.md">Abrir especificação (03-rag-eval-mcp-studio.md) →</a>
+      <div class="card-head"><h3>Projeto 03 · Plataforma RAG, Eval de LLMs &amp; Servidor MCP</h3><span class="badge b-p0">Foco ML &amp; AI Security</span></div>
+      <p><b>v1 (Jr):</b> RAG (<code>pgvector</code>/Chroma) em SSE streaming + servidor MCP em Python, <b>Golden Dataset versionado (50–100 casos)</b> no CI (Promptfoo + Ragas/DeepEval), <b>Langfuse tracing</b> (custo/latência/hash), Prompt Injection + Cohen's Kappa + 3 case studies EN.</p>
+      <p><b>v2 (Pleno · ML/AI Sec):</b> Busca Híbrida (BM25 + vetorial) + Re-ranking, agente stateful (<code>LangGraph</code>) com fallback local/frontier, <b>SFT + DPO</b> e <b>Red Teaming OWASP Top 10 for LLM</b>.</p>
+      <p class="mute"><b>Cursos E1/Pleno:</b> HF MCP + AI Agents + LLM + <code>smol-course</code>, Databricks GenAI, fCC Data Analysis.</p>
+      <a class="cta" href="projetos/03-rag-eval-mcp-studio.md">Abrir especificação completa (03-rag-eval-mcp-studio.md) →</a>
     </article>
 
     <article class="card proj">
-      <div class="card-head"><h3>Projeto 04 · Pipeline de Dados End-to-End (ETL + Spark + BI)</h3><span class="badge b-p0">8 gaps (3 P0 + 5 P1)</span></div>
-      <p><b>Base:</b> Arquitetura Medallion (Bronze→Gold) sobre dataset público real, SQL analítico e dashboard executivo.</p>
-      <p><b>Stack:</b> Polars &amp; Pandas, Pandera, PostgreSQL 16 (CTEs/Window Functions/EXPLAIN), Prefect + dbt Core, PySpark (Databricks Community), Metabase em Docker, GCP Storage.</p>
-      <a class="cta" href="projetos/04-pipeline-dados-bi-spark.md">Abrir especificação (04-pipeline-dados-bi-spark.md) →</a>
+      <div class="card-head"><h3>Projeto 04 · Pipeline de Dados End-to-End (ETL + Spark + BI)</h3><span class="badge b-p0">Foco ML &amp; MLOps</span></div>
+      <p><b>v1 (Jr):</b> Medallion (Bronze→Gold) com Polars/Pandas + <b>Pandera</b>, <b>DuckDB local-first sobre Parquet/Iceberg</b>, PostgreSQL 16 (CTEs/Window Functions), Star Schema (Kimball), Prefect + dbt Core, PySpark, <code>LightGBM</code>/<code>XGBoost</code> + <code>MLflow</code>, Metabase + GCP Storage.</p>
+      <p><b>v2 (Pleno · MLOps):</b> SCD Type 2, backfill idempotente, Data Contracts, Feature Engineering + <b>SHAP</b>, monitoramento de <b>Data/Model Drift (<code>Evidently AI</code>)</b> + Model Registry.</p>
+      <p class="mute"><b>Cursos E1/Pleno:</b> HackerRank SQL, Databricks, dbt, Kaggle (Pandas/SQL/ML/Feat.Eng/TimeSeries/SHAP), GCP BQ, Azure ML DP-3007.</p>
+      <a class="cta" href="projetos/04-pipeline-dados-bi-spark.md">Abrir especificação completa (04-pipeline-dados-bi-spark.md) →</a>
     </article>
 
     <article class="card proj">
-      <div class="card-head"><h3>Projeto 05 · Lab Infra Linux, K8s, Redes &amp; Runbooks</h3><span class="badge b-p1">10 gaps (10 P1)</span></div>
-      <p><b>Base:</b> Orquestração do Projeto 01 em Kubernetes local + hardening, redes/VPN, DR testado e KB de suporte.</p>
-      <p><b>Stack:</b> Kubernetes (kind/k3s), systemd, UFW/fail2ban, WireGuard + Wireshark, Bash (<code>shellcheck</code>), backup/restore Postgres, OWASP checklist, playbooks ITIL + Windows/PowerShell + Entra ID.</p>
-      <a class="cta" href="projetos/05-lab-infra-k8s-sec-suporte.md">Abrir especificação (05-lab-infra-k8s-sec-suporte.md) →</a>
+      <div class="card-head"><h3>Projeto 05 · Lab Infra Linux, K8s, IaC, Redes &amp; Suporte</h3><span class="badge b-p1">Foco Cibersegurança</span></div>
+      <p><b>v1 (Jr):</b> <b>Terraform com tags FinOps + <code>trivy config</code></b>, Ansible, Kubernetes local (<code>kind</code>/<code>k3s</code>), <code>systemd</code>, hardening (<code>fail2ban</code>/UFW), <b>Cloudflare Tunnel/WAF</b>, WireGuard + Wireshark, Bash (<code>shellcheck</code>), pacote <code>.deb</code>/<code>PKGBUILD</code>, <code>pg_dump</code> + restore testado, playbooks ITIL/Windows/Entra ID e SOC 2/LGPD.</p>
+      <p><b>v2 (Pleno · CloudSec):</b> Zero Trust K8s (<code>NetworkPolicies</code> + <code>cosign</code>), <b>SIEM local (Wazuh/alertas)</b>, validação ofensiva controlada na API, Postmortem Blameless + S3 Lifecycle.</p>
+      <p class="mute"><b>Cursos E1/Pleno:</b> MS Applied Skills (Azure/AD/AKS/Entra/Defender), LF (LFS101/LFS158/LFEL1002/LFD121), Isovalent eBPF, Cisco NetAcad Cyber, AWS Security/EKS.</p>
+      <a class="cta" href="projetos/05-lab-infra-k8s-sec-suporte.md">Abrir especificação completa (05-lab-infra-k8s-sec-suporte.md) →</a>
     </article>
   </div>
 
   <div class="warn" style="margin-bottom:28px;">
-    <b>Rotina Contínua (gaps não-projeto):</b> <b>#118</b> acumular 6–12 meses na Caminho Digital · <b>#101</b> NeetCode 75 (3–5/semana) · <b>#117</b> 5 histórias STAR em inglês · <b>#115</b> 2–3 PRs Open Source reais · <b>#111</b> padronizar nomes dos repos no GitHub.
-    <br><b>Trilha Opcional (P2/P3 &amp; stacks corporativas BR):</b> Java/Spring Boot, C#/.NET, Django, Go e itens P2/P3 só entram se você decidir mirar um nicho específico.
+    <b>Escopo 100% fechado — os únicos 24 gaps fora de curso (resolvidos nos projetos + rotina):</b>
+    <br>• <b>14 gaps técnicos sem certificado gratuito (todos cobertos nos 5 projetos):</b> <code>#41</code> <code>pytest-cov</code> (P0) · <code>#53</code> <code>structlog</code>, <code>#58</code> Pandera (P1) · <code>#75</code> Stripe, <code>#81</code> pthreads, <code>#82</code> Laravel, <code>#93</code> Profiling, <code>#95</code> Vue, <code>#97</code> <code>.deb</code>/PKGBUILD, <code>#101</code> Sentry, <code>#102</code> Cloudflare, <code>#112</code> Vercel (P2) · <code>#118</code> Rails, <code>#119</code> vLLM/Ray (P3). <i>(Laravel, Vue e Rails só entram se mirar vaga específica dessas stacks.)</i>
+    <br>• <b>10 gaps de carreira/portfólio:</b> <code>#2</code> acumular 6–12 meses na Caminho Digital · <code>#8</code> 5 histórias STAR em inglês · <code>#9</code> estudos de caso LLM · <code>#14</code> 2–3 PRs Open Source · <code>#17</code> semestre PUC · <code>#40/#51/#52/#92</code> diagramas, nomes neutros, GIFs e badges no GitHub · <code>#54</code> artigos em inglês.
+    <br>• <b>Arquivos de referência no workspace:</b> especificações em <a class="ext" href="projetos/01-api-saas-producao.md">projetos/01</a>, <a class="ext" href="projetos/02-dashboard-ts-qa-e2e.md">02</a>, <a class="ext" href="projetos/03-rag-eval-mcp-studio.md">03</a>, <a class="ext" href="projetos/04-pipeline-dados-bi-spark.md">04</a>, <a class="ext" href="projetos/05-lab-infra-k8s-sec-suporte.md">05</a> · metodologia em <a class="ext" href="PADRAO-ESTUDO.md">PADRAO-ESTUDO.md</a> · <a class="ext" href="README.md">README.md</a>.
   </div>
 
   <h2>4. Catálogo Completo de Gaps &amp; Ações (121 itens)</h2>
@@ -282,28 +339,28 @@
     </table>
   </div>
 
-  <h2>3. Ordem Prática Sugerida (Primeiros Passos)</h2>
+  <h2>5. Ordem Prática Sugerida (Primeiros Passos → E1 80% → v2 Pleno)</h2>
   <div class="roadmap">
     <div class="phase">
-      <h3>Bloco 1 (Semanas 1–2) · Vitrine &amp; QA</h3>
+      <h3>Fase 1 (0 → 40% E1 · ~62h) · Base Rápida &amp; Projeto 01</h3>
       <ul>
-        <li><b>Playwright E2E + pytest-cov</b> no CI de 1 projeto real (+10–15 pts em QA/Estágio).</li>
-        <li><b>3 estudos de caso de rubricas/bias auditing</b> no portfólio GitLab (destrava AI Eval USD).</li>
-        <li><b>Diagramas Mermaid + GIFs</b> nos 4 READMEs principais + <b>NeetCode 75</b> diário.</li>
+        <li><b>Já feito:</b> AWS Cloud Essentials (Credly · 7,0%), HackerRank REST API Intermediate (9,6% acum.) e Anthropic AI Fluency (opcional).</li>
+        <li><b>Próximos certificados rápidos:</b> HackerRank SQL (5h) + Databricks (6h) + TAU Playwright (10h) + MS Applied Skills Azure/AKS (12h) + System Design (5h) + HackerRank DSA/Python (6h) + TAU API Testing (4h) + HF MCP (12h).</li>
+        <li><b>Prática:</b> subir a <b>v1 do Projeto 01</b> (FastAPI + Postgres + Redis + pytest-cov + OIDC + Trivy).</li>
       </ul>
     </div>
     <div class="phase">
-      <h3>Bloco 2 (Semanas 3–4) · Dados, Auth &amp; Cloud</h3>
+      <h3>Fase 2 (40% → 80% E1 · +227h) · Projetos 02, 03, 04 e 05 (v1)</h3>
       <ul>
-        <li><b>FastAPI + PostgreSQL 16 + Alembic + JWT</b> em <b>Docker Compose</b> (+8–14 pts em Backend/Dados).</li>
-        <li><b>AWS Cloud Practitioner Essentials</b> + 1 deploy em EC2/Cloud Run + S3 (+10–16 pts).</li>
+        <li><b>Certificados E1 (#10 ao #26):</b> dbt, HackerRank Java/Go/Angular, IBM SkillsBuild, Redis (Get Started), Terraform, Kaggle, SkillUp, Linux (LFS101/LFS148/LFS158/Rust/<code>LFD121</code>), HF AI Agents, TAU Cypress/Load.</li>
+        <li><b>Prática:</b> fechar a <b>v1 dos Projetos 02–05</b> + portfólio público (diagramas Mermaid, GIFs, badges CI, 3 case studies EN).</li>
       </ul>
     </div>
     <div class="phase">
-      <h3>Bloco 3 (Semanas 5–8) · Escala &amp; Diferenciais</h3>
+      <h3>Fase 3 (Pós-80% · Faixa Pleno ML &amp; Cibersegurança)</h3>
       <ul>
-        <li><b>TypeScript strict</b> no React + <b>RAG com pgvector</b> (+8–13 pts).</li>
-        <li><b>2–3 PRs open source</b> reais + <b>Active Directory / Google IT Support</b> se focar em Suporte USD.</li>
+        <li><b>Certificados Pleno:</b> Linux <code>LFD121</code> + AWS Security/EKS + MS Security/DP-3007 + Cisco Cyber + HF <code>smol-course</code> + Kaggle Feat. Eng/Time Series/SHAP.</li>
+        <li><b>Evolução v2 nos mesmos repos:</b> AppSec (STRIDE, SBOM, SAST/DAST), RAG híbrido + Red Teaming LLM, Drift/MLflow, Zero Trust K8s + SIEM local.</li>
       </ul>
     </div>
   </div>
