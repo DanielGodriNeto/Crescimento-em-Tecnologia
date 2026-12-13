@@ -66,3 +66,37 @@ Criar repositório público no GitHub (`gh repo create <Nome-do-Curso> --public 
 2. **Obsidian Central (`~/Documents/Github/mapa-sistema/`):** criar `projetos/<Nome-do-Curso>.md` (`categoria`, `estado`, `## Resumo`, `## Relacionados`), rodar `python -I scripts/mapa_sync.py --public ../mapa-sistema-public`, commitar e dar push (em `mapa-sistema` e `mapa-sistema-public`).
 3. **Portfólio (`~/Documents/Github/Resume-Portifolio-Vagas/`):** atualizar `index.html` (PT/EN/JP) e `README.md` com métricas reais medidas e dar push.
 4. **CodeGraph:** rodar `codegraph init` no repositório novo do curso.
+
+---
+
+## 5. Modo B: Certificações "Só Prova" (Zero Leak — Padrão Default)
+
+Para certificações e acreditações sem aulas/vídeos (ex.: **HackerRank**, **Databricks Accreditation**):
+
+- **Regra estrita de Zero Leak:** **proibido vazar, reproduzir ou parafrasear questões reais da prova.** Todo conteúdo deve ser **100% autoral**, baseado apenas no *syllabus* público oficial.
+- **Entregas obrigatórias no repositório dedicado (`~/Documents/Github/<Nome-da-Certificacao>/`):**
+  1. **`assets/`:** PDF original do certificado, PNG 200 DPI e `badge.svg` customizado.
+  2. **`notas/` (Obsidian-Ready):**
+     - `01-...md` a `06-...md`: 5–6 módulos autorais cobrindo o syllabus oficial, com resumo, diagrama **Mermaid**, `[[wikilinks]]` e pegadinhas clássicas.
+     - `CHEATSHEET-<Curso>.md` (1 página), `anki-<curso>.csv`, `00-MAPA-<Curso>.md` (MOC global) e `Entrevista-Ingles-e-Projetos.md` (Q&A em inglês + ponte real com os projetos do portfólio).
+  3. **`lab/` (Engenharia Prática + Performance + Testes):**
+     - Dataset e schema realistas autorais + **10–15 desafios inéditos** progressivos.
+     - **Suíte de testes executável** (ex.: `lab/test_queries.py`) validando todas as soluções e edge cases (`NULL`, empates, agregações vazias).
+     - **Benchmark real de performance:** script gerando **50.000+ linhas** (ex.: no SQLite) medindo tempo de execução e plano (`EXPLAIN QUERY PLAN` — *Full Table Scan* vs. *Index Scan*), com métricas reais registradas no `README.md`.
+  4. **`mapa-interativo.html` (Estilo Blueprint Mono):**
+     - Grafo SVG clicável dos módulos + progresso em `localStorage`.
+     - **Playground / runtime real no navegador** (ex.: SQLite via WebAssembly / `sql.js`) executando código real contra o dataset e com juiz automático para os desafios autorais.
+     - Quiz conceitual **100% autoral** com **Prova Cronometrada** e filtro *"Só o que errei"*.
+  5. **`README.md` Showcase:** badge clicável verificável, métricas reais medidas do benchmark/testes e tabela completa de módulos e desafios.
+- **Micro-commits atômicos (mesma granularidade da Seção 3, sem atribuição de IA):**
+  - 3 commits por módulo em `notas/` (conceito/exemplos, Mermaid/Obsidian, desafios/ponte).
+  - 1 commit por artefato em `lab/` (dataset/schema, suíte de testes, script de benchmark, resultados medidos).
+  - 1 commit por feature no `mapa-interativo.html` (shell/grafo, progresso/links, playground real WASM + juiz automático, quiz cronometrado + filtro de erros).
+  - 1 commit por artefato de síntese (`.gitignore`, `assets/`, MOC, cheatsheet, Anki CSV, entrevista/projetos, `README.md`).
+
+---
+
+## 6. Padrão de Badges & Mural no Perfil (`DanielGodriNeto/README.md`)
+
+- **Por certificação/curso:** gerar **badge Shields.io clicável** apontando para a URL oficial de verificação do certificado/badge **+** um **`assets/badge.svg`** próprio no repositório.
+- **Mural central no perfil:** manter a seção **"Certificações & Badges"** atualizada em `~/Documents/Github/DanielGodriNeto/README.md` empilhando todos os badges verificáveis concluídos (AWS, Claude AI Fluency, HackerRank SQL, HackerRank REST API, TAU, Databricks, etc.).
