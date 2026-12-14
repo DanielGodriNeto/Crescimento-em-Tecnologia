@@ -32,8 +32,8 @@ Plano de estudos E1 (cursos gratuitos com certificado verificável), catálogo d
 ## 5. TODOs Fixos (Catalogação & Badges)
 - [ ] **Mural de Badges retroativo (`~/Documents/Github/DanielGodriNeto/README.md`):** gerar badges Shields.io clicáveis + `assets/badge.svg` para **todos os cursos já concluídos** (AWS Cloud Practitioner Essentials, AI Fluency: Framework & Foundations, HackerRank REST API Intermediate, etc.) e completar a seção "Certifications & Badges" no README do perfil (HackerRank SQL Basic já adicionado).
 - [x] **Catalogar `HackerRank-SQL-Basic` (`fd42fbe736e7`):** concluído em Modo B (Zero Leak + SQLite WASM/`sql.js` + `17/17` pytest + Benchmark 60k linhas até `76.8x` + sincronização completa), repositório público `DanielGodriNeto/HackerRank-SQL-Basic`.
+- [x] **Catalogar `TAU-Introduction-to-Playwright` (`cdc03542`):** concluído em Modo A (8 notas + 26 questões oficiais + `lab/` Playwright TS strict `8/8` passing, `1.90x` speedup 4 workers + Big Tech Release UI + roteiro 30s LinkedIn), repositório público `DanielGodriNeto/TAU-Introduction-to-Playwright`.
 - [ ] **Fila seguinte em `Downloads/inbox-cursos/`:**
   - `HackerRank-REST-API-Intermediate` (`3d53ee0041dd`) — Modo B (Zero Leak)
   - `TAU-Advanced-Playwright` (`5b3ae3ab`) — Modo A (com transcrições)
-  - `TAU-Introduction-to-Playwright` (`cdc03542`) — Modo A (com transcrições)
   - `Databricks-GenAI-Fundamentals` (`d4adbb5c-42c1-496a-992a-0aa36e491db3`) — Modo B (Zero Leak)
