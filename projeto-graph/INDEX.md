@@ -15,6 +15,10 @@ Plano de estudos E1 (cursos gratuitos com certificado verificável), catálogo d
 - `cursos/LISTA-CURSOS-E1.md` — lista completa ordenada (`0` a `40` + Faixa Pleno) com links diretos de todos os cursos.
 - `relatorio_gaps_prioridades.html` — ranking de gaps e ordem completa dos cursos E1.
 - `projetos/01-plano-releases.md` — mapeamento incremental curso → release (`v0.1` a `v2.0`) do Projeto 01 (`pulsehook-api`).
+- `projetos/02-plano-releases.md` — mapeamento incremental curso → release (`v0.1` a `v2.0`) do Projeto 02 (Dashboard TS + QA E2E).
+- `projetos/03-plano-releases.md` — mapeamento incremental curso → release (`v0.1` a `v2.0`) do Projeto 03 (RAG, Eval & MCP Studio).
+- `projetos/04-plano-releases.md` — mapeamento incremental curso → release (`v0.1` a `v2.0`) do Projeto 04 (Pipeline de Dados, dbt, DuckDB, PySpark & BI).
+- `projetos/05-plano-releases.md` — mapeamento incremental curso → release (`v0.1` a `v2.0`) do Projeto 05 (Lab Infra, K8s, IaC, Redes & Suporte).
 - `anotacoes/projeto-01/HANDOFF-ESTADO-ATUAL.md` — estado detalhado de métricas, posts e credenciais.
 - `posts/01-mockup-projeto-01-aws-rest-api.md` — Post 01 (publicado).
 - `posts/02-mockup-projeto-01-v03-sql-postgres.md` — Post 02 (métricas `v0.3.0` preenchidas; falta link do certificado HackerRank SQL + carrossel PDF).
